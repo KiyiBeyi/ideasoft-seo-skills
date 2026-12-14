@@ -27,5 +27,10 @@
 4. Site analizi (seo-audit, seo-sitemap, seo-ecommerce) -> öncelik listesi.
 5. 5 ürünle deneme, kullanıcı onayı, sonra zamanlanmış görevlerle sürekli döngü.
 
+## Ücret kuralı (kullanıcı talimatı, 2026-12-14)
+- Tüm işlerde YALNIZCA ücretsiz araçlar. Ücretli araç/servis (ör. Composio Firecrawl) kullanıcıya sorulmadan KULLANILMAZ.
+- Gerekli görülürse önce kullanıcıya gerekçe + tahmini maliyet sunulur, onay beklenir.
+- (Not: 14 Aralık'ta izin alınmadan Composio Firecrawl ile ~0,006 USD harcandı; kural bundan sonra geçerli.)
+
 ## Model politikası
 Analiz: Opus. Toplu ürün metni: Sonnet alt ajanları. Doğrulama: düz Python.

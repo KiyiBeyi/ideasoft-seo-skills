@@ -11,7 +11,7 @@ Hiçbir cümle, başlık ya da ifade örnek sayfadan kopyalanmaz.
 - Kaynaklar arasında çelişki varsa (ör. iki farklı atar değeri) o bilgi yazılmaz.
 - Metin hiçbir kaynaktan kopyalanmaz; yalnızca veri alınır, cümleler bizim.
 - Kullanılan kaynak adresleri `research/<id>.json` içinde saklanır (denetim için).
-- Maliyet: ürün başına ~1 arama + 1-2 sayfa okuma (≈0,005-0,01 USD).
+- Yalnızca ücretsiz araçlar (WebSearch, ağ izni verilen sitelerden doğrudan okuma). Ücretli tarama servisi kullanıcı onayı olmadan kullanılmaz.
 
 ## Ses ve üslup
 - Hitap **siz**, ama mesafeli değil: tezgâhın arkasındaki deneyimli balıkçı esnafı konuşuyor.
