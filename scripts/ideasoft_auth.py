@@ -10,11 +10,40 @@ Kullanım:
   ideasoft_auth.py code <KOD>     -> kodu anahtara çevirir, state/tokens.json'a kaydeder
   ideasoft_auth.py token          -> geçerli erişim anahtarını verir (gerekirse yeniler)
 Anahtar değerleri asla ekrana yazılmaz, yalnızca 'token' komutu stdout'a basar.
+
+Kalıcılık: Anahtarlar ÖZEL (private) depo kiyibeyi/ideasoft-seo-state içinde tutulur.
+Bu depo, bu deponun yanına klonlanmışsa (../ideasoft-seo-state veya IDEASOFT_STATE_DIR)
+okumadan önce çekilir (git pull), her yenilemeden sonra commit+push edilir.
+Klon yoksa yerel state/tokens.json kullanılır (git dışı). Anahtar ASLA bu (public) depoya yazılmaz.
 """
-import json, os, sys, time, secrets, urllib.parse, urllib.request
+import json, os, subprocess, sys, time, secrets, urllib.parse, urllib.request
 from pathlib import Path
 
-STATE = Path(__file__).resolve().parent.parent / "state" / "tokens.json"
+ROOT = Path(__file__).resolve().parent.parent
+_sd = os.environ.get("IDEASOFT_STATE_DIR") or str(ROOT.parent / "ideasoft-seo-state")
+STATE_REPO = Path(_sd) if (Path(_sd) / ".git").exists() else None
+STATE = (STATE_REPO / "tokens.json") if STATE_REPO else ROOT / "state" / "tokens.json"
+
+def _git(*a):
+    return subprocess.run(["git", "-C", str(STATE_REPO), *a], capture_output=True, text=True)
+
+def state_pull():
+    if STATE_REPO and _git("rev-parse", "--verify", "-q", "HEAD").returncode == 0:
+        _git("pull", "-q", "--ff-only")
+
+def state_push():
+    if not STATE_REPO:
+        return
+    _git("add", "tokens.json")
+    if _git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    _git("commit", "-q", "-m", "token guncellendi")
+    for _ in range(4):
+        r = _git("push", "-q", "-u", "origin", "HEAD:main")
+        if r.returncode == 0:
+            return
+        time.sleep(2)
+    print("UYARI: anahtar özel depoya gönderilemedi; yerel kopya duruyor.", file=sys.stderr)
 
 def env(k):
     v = os.environ.get(k)
@@ -38,6 +67,7 @@ def post_token(data):
     STATE.parent.mkdir(parents=True, exist_ok=True)
     STATE.write_text(json.dumps(tok))
     os.chmod(STATE, 0o600)
+    state_push()
     return tok
 
 def cmd_url():
@@ -53,6 +83,7 @@ def cmd_code(code):
           f"yenileme anahtarı: {'var' if tok.get('refresh_token') else 'YOK'}")
 
 def cmd_token():
+    state_pull()
     if not STATE.exists():
         sys.exit("Önce onay gerekli: ideasoft_auth.py url")
     tok = json.loads(STATE.read_text())

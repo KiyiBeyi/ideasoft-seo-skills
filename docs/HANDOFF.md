@@ -14,6 +14,13 @@
 - Dönüş adresi www'lu geldi (https://www.mutlubalikcilik.net/?state=..&code=..&domain=..&user_id=3); token takası yine de www'suz redirect_uri ile başarılı.
 - `GET /admin-api/products?limit=1` -> 200, liste döner. SEO alanları: `name`, `slug`, `pageTitle`, `metaDescription`, `metaKeywords`, `canonicalUrl`, `targetKeyword`, `detail.details` (HTML açıklama, `detail.id` ayrı kayıt), ayrıca bilgi amaçlı `solvedCount`/`seoTotalRuleCount` (İdeaSoft SEO puanı).
 
+## Anahtar kalıcılığı (kullanıcı seçimi: A)
+- Özel depo: `kiyibeyi/ideasoft-seo-state` (private). `tokens.json` orada; `ideasoft_auth.py` okumadan önce pull, yenilemeden sonra commit+push yapar.
+- Depo bu deponun yanına (`../ideasoft-seo-state`) klonlanmalı ya da `IDEASOFT_STATE_DIR` verilmeli; yoksa yerel `state/` kullanılır.
+- Zamanlanmış/yeni oturumlarda HER İKİ depo da oturuma eklenmeli (kurulum betiği özel depoyu kendi başına çekemez).
+- Bu depo PUBLIC: anahtar asla buraya yazılmaz.
+- Hatırlatma: kurulum oturunca API uygulamasında yalnızca Katalog okuma/yazma + Mağaza okuma bırakılıp yeniden onay alınacak.
+
 ## Sıradaki adımlar
 1. ~~OAuth~~ tamam. ~~Örnek ürün çek~~ tamam; kalan: SKILL.md'ye yukarıdaki alan adlarını işle, PUT ile güncelleme biçimini tek üründe doğrula.
 3. Search Console servis hesabı kurulumu (GSC_CREDENTIALS_PATH).
