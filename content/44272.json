@@ -19,8 +19,6 @@
    "Trout Master"
   ]
  ],
- "scene_title": "Merada SPRO Wobbla",
- "scene": "Derenin taşlık bir dönemecinde suyun yavaşladığı cebi görürsünüz. Wobbla'yı cebin biraz ötesine atıp sararken yem sığda sağa sola kırılarak çalışır. Alabalık çoğu zaman o düzensiz hareketin ortasında vurur.",
  "features": [
   [
    "Kompakt gövde",
@@ -43,7 +41,6 @@
    "Klipsle hızlı ve pratik bağlantı sağlar."
   ]
  ],
- "tip": "Wobbla'yı düz sarmayın; birkaç tur sarıp bir saniye durun. Duruşta yem hafifçe yükselir, vuruşların çoğu o anda gelir.",
  "usage_title": "Hangi Av, Hangi Balık?",
  "usage": "Tatlı suda LRF ve ultra hafif (UL) avcılığa uygundur. Özellikle dere ve göllerde alabalık için tercih edilir.",
  "targets": [
@@ -106,5 +103,10 @@
   ]
  ],
  "closing": "Renk ve takım seçiminde aklınıza takılan olursa <strong>Mutlu Balıkçılık</strong>'a yazın; merada işe yarayanı birlikte bulalım.",
- "meta": "SPRO Trout Master Wobbla: 2,15 g mikro crankbait, tek #6 iğne, UV aktif karın, 4 renk. Alabalık için LRF ve ultra hafif maket yem."
+ "meta": "SPRO Trout Master Wobbla: 2,15 g mikro crankbait, tek #6 iğne, UV aktif karın, 4 renk. Alabalık için LRF ve ultra hafif maket yem.",
+ "tips": [
+  "Wobbla'yı düz sarmayın; birkaç tur sarıp bir saniye durun. Duruşta yem hafifçe yükselir, vuruşların çoğu o anda gelir.",
+  "Hafif yemi uzağa atmak için ince misina kullanın; kalın misina atış mesafesini ve yemin çalışmasını düşürür.",
+  "Bağlantıyı gagadaki halkaya küçük bir klipsle yapın; düğümü doğrudan bağlamak yemin hareketini kısıtlayabilir."
+ ]
 }

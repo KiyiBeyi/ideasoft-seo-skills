@@ -52,11 +52,17 @@ def features(c):
 
 
 def tip(c):
-    if not c.get("tip"):
+    tips = c.get("tips") or ([c["tip"]] if c.get("tip") else [])
+    if not tips:
         return ""
-    return (f'<div style="{SEC}border:2px dashed {YELLOW};border-radius:14px;padding:18px 20px;background:{CREAM};box-sizing:border-box;">'
-            f'<div style="font-size:13px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#9A6B00;margin:0 0 6px;">'
-            f'Usta\'nın Notu</div><p style="margin:0;font-size:16px;color:{INK};">{c["tip"]}</p></div>')
+    items = "".join(
+        f'<div style="display:flex;gap:12px;margin:0 0 12px;">'
+        f'<div style="flex:0 0 28px;height:28px;border-radius:50%;background:{SEA};color:{YELLOW};font-weight:700;'
+        f'text-align:center;line-height:28px;font-size:14px;">{i}</div>'
+        f'<p style="margin:3px 0 0;font-size:16px;color:{INK};">{t}</p></div>' for i, t in enumerate(tips, 1))
+    return (f'<div style="{SEC}border:2px dashed {YELLOW};border-radius:14px;padding:20px 22px 8px;background:{CREAM};box-sizing:border-box;">'
+            f'<h2 style="font-size:22px;line-height:1.3;font-weight:700;color:{SEA};margin:0 0 14px;">Ustaların Tavsiyesi</h2>'
+            f'{items}</div>')
 
 
 def usage(c):
@@ -94,7 +100,7 @@ def closing(c):
 
 
 def render(c):
-    return (f'<div style="{WRAP}">' + hero(c) + scene(c) + features(c) + tip(c) + usage(c)
+    return (f'<div style="{WRAP}">' + hero(c) + tip(c) + features(c) + usage(c)
             + specs(c) + faq(c) + closing(c) + "</div>")
 
 

@@ -19,8 +19,6 @@
    "No:1"
   ]
  ],
- "scene_title": "Merada Oslo 5'li Set",
- "scene": "Göl kıyısında rüzgârın sırtınızda olduğu bir noktaya geçersiniz. 4 gramlık kaşık hafif kamışla rahatça uzağa gider, suya düşünce dönen pulu ilk metrelerde çalışmaya başlar. Beş renk, gün içinde değişen ışığa ayak uydurmanıza yeter.",
  "features": [
   [
    "5 farklı kaşık",
@@ -43,7 +41,6 @@
    "Kaşıklar ayrı gözlerde durur, iğneler birbirine dolanmaz."
   ]
  ],
- "tip": "Akarsuda kaşığı akıntıya karşı değil, akıntıya çapraz atın. Akıntı pulu kendiliğinden döndürür, siz sadece misinayı gergin tutarsınız.",
  "usage_title": "Nerede, Hangi Balığa?",
  "usage": "Dere, göl ve akarsularda hafif spin takımlarıyla kullanılır; alabalık ve diğer tatlı su avcı balıkları için uygundur.",
  "targets": [
@@ -102,5 +99,10 @@
   ]
  ],
  "closing": "Takımınıza uygun kaşığı seçmekte zorlanırsanız <strong>Mutlu Balıkçılık</strong>'a sorun; birlikte karar verelim.",
- "meta": "Oslo 5'li döner kaşık seti No:1: 5,8 cm, 4 g, 5 farklı renk, üçlü iğne ve bölmeli kutu. Dere ve gölde alabalık için hafif takım yemi."
+ "meta": "Oslo 5'li döner kaşık seti No:1: 5,8 cm, 4 g, 5 farklı renk, üçlü iğne ve bölmeli kutu. Dere ve gölde alabalık için hafif takım yemi.",
+ "tips": [
+  "Akarsuda kaşığı akıntıya karşı değil, akıntıya çapraz atın. Akıntı pulu kendiliğinden döndürür, siz sadece misinayı gergin tutarsınız.",
+  "Sığ yerlerde kaşık suya düşer düşmez sarmaya başlayın; derin göl kıyısında birkaç saniye batmasını bekleyip farklı derinlikleri deneyin.",
+  "Misinanın burulmasını önlemek için kaşığı fırdöndülü bir klipsle bağlayın."
+ ]
 }

@@ -1,26 +1,128 @@
 {
  "title": "Kıyıdan Uzağa, Ağır Takımla: Okuma Revenger Tele Surf 390 cm",
  "lead": "<strong>Okuma Revenger Tele Surf 390 cm, kıyıdan uzağa atış yapmak isteyenler için 100-200 gram atarlı, teleskopik bir surf kamışıdır.</strong> Yüksek katsayılı karbon gövdesi, sert (H) karakteri ve 456 gramlık ağırlığıyla uzun av saatlerinde ağır surf takımlarını daha az yorularak kullanmanıza yardımcı olur.",
- "chips": [["Boy", "390 cm"], ["Atar", "100-200 g"], ["Ağırlık", "456 g"], ["Parça", "4 · Teleskopik"]],
- "scene_title": "Merada Okuma Revenger Tele Surf",
- "scene": "Sahile indiniz, balık kıyıdan uzakta, kumun bittiği taşlık hatta dolaşıyor. 390 cm boy, atış sırasında uzun bir kol gibi çalışır ve takımı bu hatta ulaştırmanıza yardım eder. Av bitince kamışı toplayıp çantanın yanına koyar, yola düşersiniz.",
- "features": [
-  ["390 cm boy", "Uzun gövde atışta daha geniş bir yay çizer; kıyıdan uzaktaki meraya ulaşmak isteyenler için."],
-  ["100-200 g atar", "Ağır surf kurşunları ve dip takımlarıyla, dalgalı ve akıntılı günlerde de takımı yerinde tutmaya uygun aralık."],
-  ["Teleskopik, 4 parça", "Parçalar iç içe girer; araçta ve toplu taşımada kolay taşınır, merada hızlı kurulur."],
-  ["Yüksek katsayılı karbon gövde", "Ağır kurşunu fırlatacak gücü, elde yormayacak bir hafiflikle (456 g) birleştirir."],
-  ["Titanyum oksit yuvalı halkalar", "Derin kalıplı halkalardan misina pürüzsüz geçer; atışta sürtünme azalır."],
-  ["Halka kılıfı ve vidalı uç kapağı", "Koruyucu halka kılıfı ve alüminyum vidalı uç kapağı, taşırken ve saklarken iç parçaları korur."]
+ "chips": [
+  [
+   "Boy",
+   "390 cm"
+  ],
+  [
+   "Atar",
+   "100-200 g"
+  ],
+  [
+   "Ağırlık",
+   "456 g"
+  ],
+  [
+   "Parça",
+   "4 · Teleskopik"
+  ]
  ],
- "tip": "Kurşunu atar aralığının içinde seçin. Üst sınıra yakın ağırlıklarda tam güç atış yerine sakin ve düzgün bir atış, hem mesafeyi hem kamışın ömrünü korur.",
+ "features": [
+  [
+   "390 cm boy",
+   "Uzun gövde atışta daha geniş bir yay çizer; kıyıdan uzaktaki meraya ulaşmak isteyenler için."
+  ],
+  [
+   "100-200 g atar",
+   "Ağır surf kurşunları ve dip takımlarıyla, dalgalı ve akıntılı günlerde de takımı yerinde tutmaya uygun aralık."
+  ],
+  [
+   "Teleskopik, 4 parça",
+   "Parçalar iç içe girer; araçta ve toplu taşımada kolay taşınır, merada hızlı kurulur."
+  ],
+  [
+   "Yüksek katsayılı karbon gövde",
+   "Ağır kurşunu fırlatacak gücü, elde yormayacak bir hafiflikle (456 g) birleştirir."
+  ],
+  [
+   "Titanyum oksit yuvalı halkalar",
+   "Derin kalıplı halkalardan misina pürüzsüz geçer; atışta sürtünme azalır."
+  ],
+  [
+   "Halka kılıfı ve vidalı uç kapağı",
+   "Koruyucu halka kılıfı ve alüminyum vidalı uç kapağı, taşırken ve saklarken iç parçaları korur."
+  ]
+ ],
  "usage_title": "Hangi Av, Hangi Balık?",
  "usage": "Kumsal ve kayalık kıyılardan yapılan surf avcılığına uygundur. Meraya ve mevsime göre kıyıya yaklaşan türler için dip takımlarıyla kullanılabilir.",
- "targets": ["Çipura", "Mırmır", "Sarıgöz", "Levrek", "Surf", "Dip avı"],
- "specs": [["Marka", "Okuma"], ["Model", "Revenger Tele Surf"], ["Model kodu", "RV-390"], ["Boy", "390 cm"], ["Atar", "100-200 g"], ["Güç", "H (sert)"], ["Yapı", "Teleskopik, 4 parça"], ["Ağırlık", "456 g"], ["Gövde", "Yüksek katsayılı karbon"], ["Halkalar", "Titanyum oksit yuvalı, derin kalıplı"], ["Donanım", "Koruyucu halka kılıfı, alüminyum vidalı uç kapağı"], ["Kullanım", "Surf, kıyıdan dip avı"]],
- "faq": [
-  ["Hangi makineyle kullanılır?", "Surf avcılığına uygun, uzun atışa elverişli büyük boy bir olta makinesiyle eşleştirilmesi önerilir."],
-  ["Daha ağır kurşun atmak istersem?", "Aynı serinin 420 cm boyundaki modeli, daha ağır takımlar ve daha uzun atış kolu isteyenler için bir üst seçenektir."],
-  ["Hafif takımla kullanılabilir mi?", "Atar aralığı 100 gramdan başladığı için hafif yem ve takımlar için uygun değildir; ağır surf takımları için tasarlanmıştır."]
+ "targets": [
+  "Çipura",
+  "Mırmır",
+  "Sarıgöz",
+  "Levrek",
+  "Surf",
+  "Dip avı"
  ],
- "closing": "Takım seçiminde kararsız kalırsanız <strong>Mutlu Balıkçılık</strong>'a sorun; merada işinize yarayacak eşleşmeyi birlikte kuralım."
+ "specs": [
+  [
+   "Marka",
+   "Okuma"
+  ],
+  [
+   "Model",
+   "Revenger Tele Surf"
+  ],
+  [
+   "Model kodu",
+   "RV-390"
+  ],
+  [
+   "Boy",
+   "390 cm"
+  ],
+  [
+   "Atar",
+   "100-200 g"
+  ],
+  [
+   "Güç",
+   "H (sert)"
+  ],
+  [
+   "Yapı",
+   "Teleskopik, 4 parça"
+  ],
+  [
+   "Ağırlık",
+   "456 g"
+  ],
+  [
+   "Gövde",
+   "Yüksek katsayılı karbon"
+  ],
+  [
+   "Halkalar",
+   "Titanyum oksit yuvalı, derin kalıplı"
+  ],
+  [
+   "Donanım",
+   "Koruyucu halka kılıfı, alüminyum vidalı uç kapağı"
+  ],
+  [
+   "Kullanım",
+   "Surf, kıyıdan dip avı"
+  ]
+ ],
+ "faq": [
+  [
+   "Hangi makineyle kullanılır?",
+   "Surf avcılığına uygun, uzun atışa elverişli büyük boy bir olta makinesiyle eşleştirilmesi önerilir."
+  ],
+  [
+   "Daha ağır kurşun atmak istersem?",
+   "Aynı serinin 420 cm boyundaki modeli, daha ağır takımlar ve daha uzun atış kolu isteyenler için bir üst seçenektir."
+  ],
+  [
+   "Hafif takımla kullanılabilir mi?",
+   "Atar aralığı 100 gramdan başladığı için hafif yem ve takımlar için uygun değildir; ağır surf takımları için tasarlanmıştır."
+  ]
+ ],
+ "closing": "Takım seçiminde kararsız kalırsanız <strong>Mutlu Balıkçılık</strong>'a sorun; merada işinize yarayacak eşleşmeyi birlikte kuralım.",
+ "tips": [
+  "Kurşunu atar aralığının içinde seçin. Üst sınıra yakın ağırlıklarda tam güç atış yerine sakin ve düzgün bir atış, hem mesafeyi hem kamışın ömrünü korur.",
+  "Teleskopik kamışı açarken parçaları uçtan değil, kalından başlayarak çekin ve halkaları aynı hizaya getirip hafifçe sıkıştırın; toplarken ters sırayla kapatın.",
+  "Av dönüşü kamışı tatlı suyla durulayıp açık hâlde kurutun; parçaların arasında kalan tuz ve kum, bir sonraki açılışta sıkışmaya yol açar."
+ ]
 }

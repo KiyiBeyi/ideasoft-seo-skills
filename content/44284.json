@@ -19,8 +19,6 @@
    "Üçlü"
   ]
  ],
- "scene_title": "Merada Oslo Döner Kaşık",
- "scene": "Sabah sisi derenin üstünden kalkmadan ilk atışı akıntının yukarısına yaparsınız. Kaşık suya girer girmez dönmeye başlar, pulu ışığı yakalar. Balık ilk renge gelmiyorsa kutuyu açıp bir sonrakine geçersiniz; on renk, sabahı denemekle geçirmenize yeter.",
  "features": [
   [
    "10 farklı kaşık",
@@ -43,7 +41,6 @@
    "Her kaşık kendi gözünde durur; iğneler birbirine dolanmaz, merada aradığınızı hemen bulursunuz."
   ]
  ],
- "tip": "Döner kaşıkta sarım hızı her şeydir. Pulun dönmeye başladığı en yavaş hızı bulun ve onun biraz üzerinde sarın; çok hızlı sarım kaşığı yüzeye kaldırır.",
  "usage_title": "Nerede, Hangi Balığa?",
  "usage": "Dere, göl ve akarsularda, hafif spin takımlarıyla kullanılır. Alabalık başta olmak üzere tatlı suyun avcı balıkları için uygundur.",
  "targets": [
@@ -107,5 +104,10 @@
   ]
  ],
  "closing": "Hangi numarayla başlayacağınızdan emin değilseniz <strong>Mutlu Balıkçılık</strong>'a yazın; meranıza göre birlikte seçelim.",
- "meta": "Oslo 10'lu döner kaşık seti: 10 farklı renk, No:1 (5,5 cm) ve No:2 (6 cm) seçeneği, üçlü iğne ve bölmeli kutu. Alabalık için hazır set."
+ "meta": "Oslo 10'lu döner kaşık seti: 10 farklı renk, No:1 (5,5 cm) ve No:2 (6 cm) seçeneği, üçlü iğne ve bölmeli kutu. Alabalık için hazır set.",
+ "tips": [
+  "Döner kaşıkta sarım hızı her şeydir. Pulun dönmeye başladığı en yavaş hızı bulun ve onun biraz üzerinde sarın; çok hızlı sarım kaşığı yüzeye kaldırır.",
+  "Berrak ve güneşli suda gümüş ve doğal tonlarla, bulanık ya da gölgeli suda canlı renklerle başlayın.",
+  "Misinanın burulmasını önlemek için kaşığı fırdöndülü bir klipsle bağlayın."
+ ]
 }

@@ -30,16 +30,16 @@ Hiçbir cümle, başlık ya da ifade örnek sayfadan kopyalanmaz.
 
 ## Bölüm sırası (veri olan bölümler yazılır)
 1. **Giriş paragrafı**: ilk cümle ürün adı + ne işe yaradığı (hedef anahtar kelime burada, kalın).
-2. **Merada** (`<h2>Merada ...</h2>`): 2-3 cümlelik kısa sahne; ürünün gerçekte nasıl kullanıldığı.
+2. **Ustaların Tavsiyesi** (sarı kesikli kutu, girişin hemen altında): 2-3 numaralı, pratik, ürüne özel ipucu. ("Merada" sahnesi kullanıcı isteğiyle kaldırıldı.)
 3. **Neden bu ürün?** 3-5 madde: her madde = gerçek bir özellik + balıkçıya faydası.
-4. **Usta'nın notu** (vurgulu kutu): tek, pratik ipucu.
+4. (Usta tavsiyesi 2. sıraya taşındı.)
 5. **Hangi av / hangi balık?** Teknik ve hedef türler ("meraya göre" çekincesiyle).
 6. **Teknik bilgiler** tablosu: yalnızca kesin veriler.
 7. **Sıkça sorulanlar**: 2-4 kısa soru-cevap (gerçek müşteri sorusu tarzı).
 8. Kapanış cümlesi: Mutlu Balıkçılık'a özgü, satış baskısı olmadan.
 
 Örnek sayfadan farklı tutulanlar: numaralı özellik kartları, "Önemli Bilgilendirme" kapanışı, seri adı etiketleri,
-bakım/saklama madde listesi şablonu kullanılmaz; bunların yerine "Merada", "Usta'nın notu" ve SSS bizim imzamız.
+bakım/saklama madde listesi şablonu kullanılmaz; bunların yerine "Ustaların Tavsiyesi" kutusu ve SSS bizim imzamız.
 
 ## SEO alanları
 - Sayfa başlığı ≤ 60 karakter: `Marka Model Ölçü/Ağırlık + Ürün Türü`.

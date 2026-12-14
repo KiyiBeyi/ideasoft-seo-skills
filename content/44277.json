@@ -19,8 +19,6 @@
    "Paddle tail"
   ]
  ],
- "scene_title": "Merada SPRO Iris Popeye",
- "scene": "İskelenin ucunda akıntı hafif, balık dipte. Hafif olanı takıp yavaş sarımla başlarsınız; kuyruk daha ilk turda sallanmaya başlar. Akıntı sertleşince 4 gramlığa geçmek için düğüm atmanız yeter, montaj zaten hazır.",
  "features": [
   [
    "Hazır montaj",
@@ -47,7 +45,6 @@
    "Iris Popeye serisinin belirgin gözü, balık için net bir hedef noktası oluşturur."
   ]
  ],
- "tip": "Önce hafif jighead'le başlayın. Yem dibe ulaşmakta zorlanıyorsa ya da akıntı sürüklüyorsa ağır olana geçin; ağır başlayıp dibe takılmaktan iyidir.",
  "usage_title": "Hangi Av, Hangi Balık?",
  "usage": "Tatlı ve tuzlu suda LRF ve hafif spin avcılığına uygundur. Meraya göre levrek, perch (tatlı su levreği), sudak ve alabalık gibi avcı balıklarda kullanılabilir.",
  "targets": [
@@ -112,5 +109,10 @@
   ]
  ],
  "closing": "Hangi ağırlıkla başlayacağınızı merada kararlaştırmak zorsa <strong>Mutlu Balıkçılık</strong>'a sorun; meranızı anlatın, birlikte seçelim.",
- "meta": "SPRO Iris Popeye To Go 6 cm: 2,5 g + 4 g Gamakatsu #1/0 jighead'li hazır silikon yem, paddle tail ve UV aktif renk. LRF ve hafif spin için."
+ "meta": "SPRO Iris Popeye To Go 6 cm: 2,5 g + 4 g Gamakatsu #1/0 jighead'li hazır silikon yem, paddle tail ve UV aktif renk. LRF ve hafif spin için.",
+ "tips": [
+  "Önce hafif jighead'le başlayın. Yem dibe ulaşmakta zorlanıyorsa ya da akıntı sürüklüyorsa ağır olana geçin; ağır başlayıp dibe takılmaktan iyidir.",
+  "Paddle tail kuyruk yavaş sarımda en iyi çalışır. Dibe değdirip kısa kaldırışlarla zıplatmak da isteksiz balıkta işe yarar.",
+  "Silikonu kullanımdan sonra güneşte bırakmayın; kendi paketinde saklamak şeklini ve rengini korur."
+ ]
 }

@@ -19,8 +19,6 @@
    "Grilamid TR 90"
   ]
  ],
- "scene_title": "Merada Shimano Ultegra",
- "scene": "Bulutlu bir sabah, ışık ne parlak ne karanlık. Gözlüğü taktığınızda suyun yüzündeki beyaz parlama çekilir; dipteki taşlar, otluklar ve aralarında gezinen balık seçilmeye başlar. Yemi nereye atacağınızı artık görerek seçersiniz.",
  "features": [
   [
    "Polarize TAC camlar",
@@ -47,7 +45,6 @@
    "Saplardaki kauçuk iç yüzeyler konfor ve kaymaz tutuş sağlar."
   ]
  ],
- "tip": "Polarize gözlükle suya güneşe sırtınızı verecek şekilde bakın. Yansıma en az o açıda olur, balığı ve dip yapısını en iyi o zaman görürsünüz.",
  "usage_title": "Nerede Kullanılır?",
  "usage": "Kıyı ve tekne balıkçılığında, LRF ve spin avında, tatlı ve tuzlu suda kullanılabilir. Bakır cam, bulutlu ve orta ışıklı günler için iyi bir seçimdir.",
  "targets": [
@@ -110,5 +107,10 @@
   ]
  ],
  "closing": "Işık koşullarınıza en uygun cam rengini seçmek için <strong>Mutlu Balıkçılık</strong>'a danışın; diğer Shimano modelleriyle karşılaştıralım.",
- "meta": "Shimano Ultegra Tortoiseshell & Copper polarize gözlük: bakır TAC cam, UV400, Grilamid TR 90 çerçeve. Orta ışıkta suyun içini net görün."
+ "meta": "Shimano Ultegra Tortoiseshell & Copper polarize gözlük: bakır TAC cam, UV400, Grilamid TR 90 çerçeve. Orta ışıkta suyun içini net görün.",
+ "tips": [
+  "Polarize gözlükle suya güneşe sırtınızı verecek şekilde bakın. Yansıma en az o açıda olur, balığı ve dip yapısını en iyi o zaman görürsünüz.",
+  "Camları kum ve tuz varken kuru bezle silmeyin; önce tatlı suyla durulayıp sonra yumuşak mikrofiber bezle kurulayın.",
+  "Bakır cam bulutlu ve orta ışıkta öne çıkar; güneşin tepede olduğu parlak öğle saatlerinde daha koyu bir cam rahat ettirir."
+ ]
 }
