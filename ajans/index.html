@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mutlu Ajans ofisi</title>
+<meta name="claude:search" content="Piksel sanat tarzında, oyun ekranı gibi görünen sanal bir SEO ajansı ofisi. Her yapay zekâ ajanı kendi masasında oturur; üzerine gelince o an yaptığı işin özeti açılır, boştakiler uyuklar. Bir masaya tıklayıp ajana görev yazılabilir. Ofis simülasyonu, ajan takip panosu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--wall:#2d2547;--wall2:#3b3160;--floor:#b9824f;--floor2:#a8733f;--ink:#fff7ea;--muted:#d9c9b0;--accent:#ffd23f;--ok:#5fe08a;--wait:#ffb03b;--idle:#8b8fa8;--panel:#1d1830}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.px{font-family:"Pixelify Sans",monospace}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;padding:20px max(16px,calc(50% - 620px)) 14px;background:var(--wall)}
+h1{margin:0;font-size:clamp(32px,5vw,48px);line-height:1.05;color:var(--accent)}
+header p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.chip{font-family:"Pixelify Sans",monospace;background:var(--panel);border:2px solid #000;box-shadow:3px 3px 0 #000;padding:6px 12px;font-size:16px}
+.chip b{font-size:22px;margin-right:6px}
+.office{position:relative;margin:0 auto;max-width:1240px;padding:0 16px 24px}
+.wall{height:70px;background:repeating-linear-gradient(90deg,var(--wall2) 0 160px,var(--wall) 160px 164px);border:4px solid #000;border-bottom:0;display:flex;gap:40px;align-items:center;padding:0 30px;overflow:hidden}
+.win{width:90px;height:44px;background:linear-gradient(#1b2a5a,#4a3a7a);border:4px solid #000;position:relative;flex:none}
+.win::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,#fff6 0 3px,transparent 4px),radial-gradient(circle at 25% 60%,#fff4 0 2px,transparent 3px)}
+.sign{margin-left:auto;font-family:"Pixelify Sans",monospace;color:var(--accent);font-size:20px;white-space:nowrap}
+.floor{border:4px solid #000;background:conic-gradient(var(--floor) 25%,var(--floor2) 0 50%,var(--floor) 0 75%,var(--floor2) 0) 0 0/48px 48px;padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.zone{background:#0002;border:3px dashed #0006;padding:12px 10px 14px;display:flex;flex-direction:column;gap:6px}
+.zone h2{margin:0 0 4px;font-size:20px;color:#2a1608;background:#f3d9a8;border:3px solid #000;align-self:flex-start;padding:0 10px;box-shadow:3px 3px 0 #000}
+.desks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px}
+.st{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;padding:6px 2px 4px;border-radius:6px;position:relative}
+.st:hover,.st:focus-visible{background:#ffffff22;outline:3px solid var(--accent)}
+.pc{position:relative;width:40px;height:46px;margin-bottom:-14px;z-index:1}
+.hair{position:absolute;left:9px;top:0;width:22px;height:10px;background:var(--h);border:2px solid #000;border-bottom:0}
+.head{position:absolute;left:9px;top:8px;width:22px;height:18px;background:#f2c49b;border:2px solid #000}
+.head::before,.head::after{content:"";position:absolute;top:6px;width:3px;height:4px;background:#000}
+.head::before{left:4px}.head::after{right:4px}
+.body{position:absolute;left:5px;top:25px;width:30px;height:21px;background:var(--s);border:2px solid #000}
+.arm{position:absolute;top:29px;width:7px;height:16px;background:var(--s);border:2px solid #000}
+.arm.l{left:0}.arm.r{right:0}
+.desk{width:100%;max-width:130px;height:50px;background:#7a4a24;border:3px solid #000;box-shadow:0 5px 0 #4a2a12;position:relative;z-index:2}
+.mon{position:absolute;left:50%;top:-22px;width:46px;height:30px;margin-left:-23px;background:#222;border:3px solid #000}
+.mon i{position:absolute;inset:3px;background:#0d1020}
+.kb{position:absolute;left:50%;bottom:8px;width:40px;height:9px;margin-left:-20px;background:#ddd;border:2px solid #000}
+.mug{position:absolute;right:8px;top:12px;width:10px;height:12px;background:#fff;border:2px solid #000}
+.name{margin-top:10px;font-family:"Pixelify Sans",monospace;font-size:15px;text-align:center;line-height:1.1;background:#000c;padding:2px 6px;display:flex;align-items:center;gap:5px}
+.dot{width:9px;height:9px;flex:none;background:var(--idle);border:1px solid #000}
+.bubble{position:absolute;top:-6px;right:6px;font-family:"Pixelify Sans",monospace;font-size:14px;background:#fff;color:#000;border:2px solid #000;padding:0 5px;z-index:3;display:none}
+.st[data-s=working] .dot{background:var(--ok)}
+.st[data-s=waiting] .dot{background:var(--wait)}
+.st[data-s=working] .mon i{background:repeating-linear-gradient(#0d1020 0 3px,#3ad17a 3px 5px);animation:scr 1s steps(4) infinite}
+.st[data-s=working] .arm{animation:type .35s steps(2) infinite}
+.st[data-s=working] .arm.r{animation-delay:.17s}
+.st[data-s=waiting] .mon i{background:#5b4300}
+.st[data-s=waiting] .bubble{display:block;animation:bob 1.2s ease-in-out infinite}
+.st[data-s=idle] .pc{transform:translateY(3px) rotate(-6deg)}
+.st[data-s=idle] .bubble{display:block;animation:bob 2s ease-in-out infinite}
+@keyframes type{50%{transform:translateY(-4px)}}
+@keyframes scr{to{background-position:0 10px}}
+@keyframes bob{50%{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#tip{position:fixed;z-index:20;max-width:300px;background:var(--panel);border:3px solid #000;box-shadow:5px 5px 0 #000;padding:12px 14px;pointer-events:none;display:none;font-size:14px}
+#tip h3{margin:0;font:700 20px "Pixelify Sans",monospace;color:var(--accent)}
+#tip .r{color:var(--muted);font-size:13px;margin-bottom:8px}
+#tip .s{font-family:"Pixelify Sans",monospace;font-size:16px;margin-bottom:4px}
+#tip .t{white-space:pre-wrap}
+#tip .u{color:var(--muted);font-size:13px;margin-top:8px}
+dialog{background:var(--panel);color:var(--ink);border:4px solid #000;box-shadow:8px 8px 0 #000;padding:20px;width:min(480px,92vw)}
+dialog::backdrop{background:#000a}
+dialog h3{margin:0 0 4px;font:700 26px "Pixelify Sans",monospace;color:var(--accent)}
+dialog p{margin:0 0 12px;color:var(--muted);font-size:14px}
+textarea{width:100%;min-height:110px;font:16px Inter,sans-serif;padding:10px;background:#0d0a18;color:var(--ink);border:3px solid #000;resize:vertical}
+textarea:focus-visible,button:focus-visible{outline:3px solid var(--accent)}
+.row{display:flex;gap:10px;justify-content:flex-end;margin-top:12px;flex-wrap:wrap}
+button.b{font:700 17px "Pixelify Sans",monospace;min-height:44px;padding:0 18px;border:3px solid #000;box-shadow:3px 3px 0 #000;cursor:pointer;background:#5a4f7a;color:#fff}
+button.b.go{background:var(--accent);color:#000}
+button.b:disabled{opacity:.5;cursor:default}
+#msg{margin-top:10px;font-size:14px;min-height:1.4em}
+.bar{max-width:1240px;margin:0 auto;padding:0 16px 28px;display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--muted);font-size:13px}
+.bar span::before{content:"■ ";color:var(--idle)}
+.bar .on::before{color:var(--ok)}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Mutlu Ajans</h1>
+    <p>mutlubalikcilik.net SEO ekibi. Masanın üzerine gelin, ne yaptığını görün. Görev vermek için tıklayın.</p>
+  </div>
+  <div class="stats">
+    <div class="chip" style="color:var(--ok)"><b id="nW">0</b>çalışıyor</div>
+    <div class="chip" style="color:var(--wait)"><b id="nA">0</b>sizi bekliyor</div>
+    <div class="chip" style="color:var(--idle)"><b id="nI">0</b>boşta</div>
+  </div>
+</header>
+<main class="office">
+  <div class="wall"><div class="win"></div><div class="win"></div><div class="win"></div><div class="sign">MUTLU AJANS · SEO KATI</div></div>
+  <div class="floor" id="floor"></div>
+</main>
+<div class="bar"><span id="cDb">Canlı veri bağlanıyor…</span><span id="cTr">Görev tetikleyici aranıyor…</span><span id="cUp"></span></div>
+<div id="tip" role="tooltip"></div>
+<dialog id="dlg">
+  <form id="frm" method="dialog">
+    <h3 id="dT"></h3>
+    <p id="dR"></p>
+    <label for="txt" class="px">Görev</label>
+    <textarea id="txt" required placeholder="Örn: Olta makinesi kategorisindeki ilk 10 ürünün meta açıklamalarını kontrol et"></textarea>
+    <div id="msg" role="status"></div>
+    <div class="row"><button type="button" class="b" id="cls">Kapat</button><button type="submit" class="b go" id="snd">Görevi gönder</button></div>
+  </form>
+</dialog>
+<script>
+{
+const A=[
+ {id:'mudur',z:0,n:'Müdür',r:'Ajans yöneticisi · kurulum ve koordinasyon',m:'Opus',s:'#e85d75',h:'#2a1a12'},
+ {id:'operasyon',z:0,n:'Operasyon şefi',r:'AKTİF oturum · işi yürütür, alt ajanlara dağıtır',m:'Opus',s:'#3d8bfd',h:'#5a3218'},
+ {id:'teknik',z:1,n:'Teknik SEO',r:'Taranabilirlik, indeks, hız, yönlendirmeler',m:'Sonnet',s:'#2bb3a3',h:'#111'},
+ {id:'sitemap',z:1,n:'Site haritası',r:'sitemap.xml analizi, eksik ve hatalı URL’ler',m:'Sonnet',s:'#8e6cf0',h:'#c98b3a'},
+ {id:'gsc',z:1,n:'Search Console',r:'Sorgular, tıklama, gösterim, indeks durumu',m:'Sonnet',s:'#f28c28',h:'#3b2314'},
+ {id:'hiz',z:1,n:'Hız & görsel',r:'Core Web Vitals, görsel alt metinleri',m:'Sonnet',s:'#4caf50',h:'#7a4a24'},
+ {id:'hikaye',z:2,n:'Hikâye yazarı',r:'Hikâyeleştirilmiş ürün anlatımı',m:'Sonnet',s:'#ff6fae',h:'#1c1c1c'},
+ {id:'icerik',z:2,n:'Ürün içeriği',r:'Zenginleştirilmiş içerik, özellik tablosu, SSS',m:'Sonnet',s:'#00a6d6',h:'#e0b04a'},
+ {id:'meta',z:2,n:'Başlık & meta',r:'Sayfa başlığı, meta açıklama, hedef kelime',m:'Sonnet',s:'#c0392b',h:'#4a2a12'},
+ {id:'sema',z:2,n:'Şema & GEO',r:'Product şeması, AI arama görünürlüğü',m:'Sonnet',s:'#6d4c9f',h:'#222'},
+ {id:'yayin',z:3,n:'İdeaSoft yayıncı',r:'API ile ürün güncelleme, yedek alma',m:'Python',s:'#ffd23f',h:'#2a1a12'},
+ {id:'kalite',z:3,n:'Kalite kontrol',r:'Uzunluk, HTML, tekrar ve iddia kontrolü',m:'Python',s:'#9aa0b5',h:'#8a5a2a'}];
+const Z=['Yönetim','Analiz','İçerik','Yayın'];
+const SL={working:'Çalışıyor',waiting:'Sizi bekliyor',idle:'Boşta'};
+const st={};let db=null,mcp=null,trig=null,cur=null,last=0;
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('floor').innerHTML=Z.map((z,zi)=>`<section class="zone"><h2>${z}</h2><div class="desks">${A.filter(a=>a.z===zi).map(a=>`
+<button class="st" id="d-${a.id}" data-id="${a.id}" data-s="idle" style="--s:${a.s};--h:${a.h}" aria-label="${esc(a.n)}">
+ <span class="bubble">zzz</span>
+ <span class="pc"><span class="hair"></span><span class="head"></span><span class="arm l"></span><span class="arm r"></span><span class="body"></span></span>
+ <span class="desk"><span class="mon"><i></i></span><span class="kb"></span><span class="mug"></span></span>
+ <span class="name"><span class="dot"></span>${esc(a.n)}</span></button>`).join('')}</div></section>`).join('');
+const ago=t=>{if(!t)return'henüz kayıt yok';const m=Math.round((Date.now()-t)/60000);return m<1?'az önce':m<60?m+' dk önce':m<1440?Math.round(m/60)+' sa önce':Math.round(m/1440)+' gün önce'};
+function sOf(id){const d=st[id];return d&&SL[d.status]?d.status:'idle'}
+function paint(){let c={working:0,waiting:0,idle:0};for(const a of A){const s=sOf(a.id);c[s]++;const el=$('d-'+a.id);el.dataset.s=s;el.querySelector('.bubble').textContent=s==='waiting'?'!':'zzz'}
+ $('nW').textContent=c.working;$('nA').textContent=c.waiting;$('nI').textContent=c.idle;
+ $('cUp').textContent=last?'Son güncelleme: '+ago(last):''}
+function tipFor(a){const d=st[a.id]||{},s=sOf(a.id);
+ return `<h3>${esc(a.n)}</h3><div class="r">${esc(a.r)} · ${esc(a.m)}</div><div class="s" style="color:var(--${s==='working'?'ok':s==='waiting'?'wait':'idle'})">${SL[s]}</div>`+
+ `<div class="t">${esc(d.task||(s==='idle'?'Şu an bir işi yok. Görev vermek için tıklayın.':''))}</div>`+(d.detail?`<div class="t" style="color:var(--muted);margin-top:6px">${esc(d.detail)}</div>`:'')+`<div class="u">${ago(d.updatedAt)}</div>`}
+const tip=$('tip');
+function showTip(el,x,y){const a=A.find(v=>v.id===el.dataset.id);tip.innerHTML=tipFor(a);tip.style.display='block';
+ const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.min(innerWidth-w-8,Math.max(8,x+16))+'px';tip.style.top=(y+h+20>innerHeight?y-h-12:y+16)+'px'}
+const fl=$('floor');
+fl.addEventListener('pointermove',e=>{const el=e.target.closest('.st');if(el&&e.pointerType==='mouse')showTip(el,e.clientX,e.clientY);else tip.style.display='none'});
+fl.addEventListener('pointerleave',()=>tip.style.display='none');
+fl.addEventListener('focusin',e=>{const el=e.target.closest('.st');if(el){const r=el.getBoundingClientRect();showTip(el,r.left,r.bottom)}});
+fl.addEventListener('focusout',()=>tip.style.display='none');
+const dlg=$('dlg');
+fl.addEventListener('click',e=>{const el=e.target.closest('.st');if(!el)return;tip.style.display='none';cur=A.find(v=>v.id===el.dataset.id);const d=st[cur.id]||{},s=sOf(cur.id);
+ $('dT').textContent=cur.n;$('dR').textContent=cur.r+' · Durum: '+SL[s]+(d.task?' — '+d.task:'');$('msg').textContent='';$('snd').disabled=false;
+ try{dlg.showModal()}catch(_){dlg.setAttribute('open','')}setTimeout(()=>$('txt').focus(),30)});
+$('cls').addEventListener('click',()=>dlg.close());
+$('frm').addEventListener('submit',async e=>{e.preventDefault();const text=$('txt').value.trim();if(!text||!cur)return;$('snd').disabled=true;const msg=$('msg');msg.textContent='Gönderiliyor…';
+ const id=Date.now()+'-'+cur.id;let saved=false,fired=false;
+ if(db){try{await db.doc('tasks/'+id).set({agent:cur.id,agentName:cur.n,text,status:'queued',createdAt:Date.now()});saved=true}catch(_){}}
+ if(mcp&&trig){try{await mcp.callTool('Claude Code Remote','fire_trigger',{trigger_id:trig.id,text:`[Ajans görevi] Ajan: ${cur.n} (${cur.id})\nGörev: ${text}\nGörev kaydı: tasks/${id}`});fired=true}catch(_){}}
+ msg.textContent=fired?'Görev iletildi, ekip uyandırıldı. Ajan işe başlayınca masası yeşile döner.':saved?'Görev sıraya alındı. Bir sonraki çalışmada ele alınacak.':'Gönderilemedi: bu görünümde canlı veri ya da tetikleyici erişimi yok.';
+ if(fired||saved){$('txt').value='';if(db){try{await db.doc('agents/'+cur.id).set({...(st[cur.id]||{}),status:fired?'working':(st[cur.id]?.status||'idle'),task:fired?'Yeni görev alındı: '+text:(st[cur.id]?.task||''),updatedAt:Date.now()})}catch(_){}}}
+ else $('snd').disabled=false});
+paint();setInterval(paint,30000);
+(async()=>{const to=setTimeout(()=>{if(!last)$('cDb').textContent='Canlı veri yanıt vermedi'},10000);
+ try{db=await claude.use('db')}catch(_){db=null}
+ if(!db){clearTimeout(to);$('cDb').textContent='Canlı veri kapalı (giriş yapılmamış olabilir)';return}
+ db.collection('agents').onSnapshot(s=>{clearTimeout(to);for(const d of s.docs){const v=d.data();st[d.id]=v;if(v.updatedAt>last)last=v.updatedAt}
+  const c=$('cDb');c.textContent='Canlı veri bağlı';c.className='on';paint()},()=>{clearTimeout(to);$('cDb').textContent='Canlı veri okunamadı'})})();
+(async()=>{const c=$('cTr');try{mcp=await claude.use('mcp')}catch(_){mcp=null}
+ if(!mcp){c.textContent='Tetikleyici erişimi yok: görevler sıraya yazılır';return}
+ try{const r=await mcp.callTool('Claude Code Remote','list_triggers',{});const p=r&&r.payload;const L=Array.isArray(p)?p:(p&&(p.triggers||p.data))||[];
+  trig=L.find(t=>/ajans|mutlubal|seo/i.test(t.name||''))||null;
+  if(trig){c.textContent='Tetikleyici hazır: '+trig.name;c.className='on'}else c.textContent='Henüz zamanlanmış görev yok: görevler sıraya yazılır'}
+ catch(_){c.textContent='Tetikleyici okunamadı: görevler sıraya yazılır'}})();
+}
+</script>
+</body>
+</html>
