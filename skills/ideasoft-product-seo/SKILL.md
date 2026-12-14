@@ -7,7 +7,7 @@ description: İdeaSoft mağazalarında ürün açıklamalarını ve ürün SEO a
 
 ## API (14 Aralık 2026'da gerçek mağazada doğrulandı)
 - Ürün: `GET/PUT /admin-api/products/{id}`. SEO alanları: `pageTitle`, `metaDescription`, `metaKeywords`, `canonicalUrl`, `targetKeyword`, `slug`.
-- **DİKKAT:** Ürün PUT gövdesinde `detail` nesnesi gönderilirse açıklama kaydı SİLİNİR (detail -> null). PUT'tan önce `detail` anahtarını gövdeden çıkar ya da açıklamayı PUT'tan SONRA yaz.
+- **DİKKAT:** Ürün PUT gövdesinde `detail` nesnesi gönderilirse açıklama kaydı SİLİNİR. `detail` anahtarı gövdeden ÇIKARILINCA açıklama korunur (doğrulandı). Hepsini `scripts/publish_product.py` yapar.
 - Açıklama: `product_details`. Var olanı güncelle: `PUT /admin-api/product_details/{detail.id}`. Yoksa: `POST /admin-api/product_details` gövde `{sku, details, extraDetails, product:{id}}` (sku zorunlu).
 - **Tema notu:** Sitedeki `<title>` `pageTitle` değil `name|marka` biçiminde basılıyor (pageTitle tema tarafından kullanılmıyor). meta description ve açıklama canlıya yansıyor.
 - Yayından sonra canlı sayfayı (`https://www.mutlubalikcilik.net/urun/<slug>`) çekip açıklama ve meta description'ı doğrula.
