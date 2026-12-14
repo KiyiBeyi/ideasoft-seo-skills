@@ -35,6 +35,10 @@ def publish(pid):
         body["metaDescription"] = c["meta"]
     if c.get("pageTitle"):
         body["pageTitle"] = c["pageTitle"]
+    if c.get("name"):
+        body["name"] = c["name"]
+        body["fullName"] = c["name"]
+    body["slug"] = p["slug"]  # adres (URL) asla değişmez
     st, r = api("PUT", f"products/{pid}", body)
     assert st == 200, (pid, "product PUT", st, r)
     html = render(c)
@@ -48,7 +52,8 @@ def publish(pid):
                                                 "extraDetails": (old_detail or {}).get("extraDetails") or "", "product": {"id": pid}})
     assert st in (200, 201), (pid, "detail", st, r)
     st, fin = api("GET", f"products/{pid}")
-    ok = fin["detail"] and fin["detail"]["details"] == html and fin["metaDescription"] == body["metaDescription"]
+    ok = (fin["detail"] and fin["detail"]["details"] == html and fin["metaDescription"] == body["metaDescription"]
+          and fin["slug"] == p["slug"] and fin["name"] == body["name"])
     print(pid, "OK" if ok else "KONTROL ET", "| detay korundu" if d else "| detay yeniden oluşturuldu", "| slug:", fin["slug"])
     return ok
 

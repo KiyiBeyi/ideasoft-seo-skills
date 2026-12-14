@@ -46,3 +46,12 @@ bakım/saklama madde listesi şablonu kullanılmaz; bunların yerine "Ustaların
 - Meta açıklama ≤ 155 karakter: fayda + 2 kesin özellik + yumuşak çağrı.
 - Anahtar kelimeler: 4-6 ifade, ürün adı varyantları + tür.
 - Uzunluk: veri bolsa 500-900 kelime; veri azsa kısa ve dürüst (150-300 kelime), dolgu yok.
+
+## Ürün adı ve SEO başlığı (her üründe, açıklamayla birlikte)
+- **Ürün adı (`name`)**: `Marka Seri/Model Ölçü Ağırlık/Atar + Ürün türü`. Yazım hatası, kesik kelime, yanlış ölçü düzeltilir
+  (ör. "3,7 cm" doğrulanmış "3 cm"), birimler tutarlı: `cm`, `gr`, sayı ile birim arası boşluk ("390 cm", "2,15 gr").
+  Türkçe arama kelimesi eklenir (Polarize, Teleskopik, Jig, Silikon Yem…). Uzunluk ~70 karakteri geçmez.
+- **Adres (slug) ASLA değişmez**: Google'daki bağlantı bozulmasın. `publish_product.py` slug'ı sabit tutar ve doğrular.
+- **SEO başlığı (`pageTitle`)** ≤ 60 karakter, ürün adının kopyası değil; arama niyetine göre (ör. "Balıkçı Gözlüğü", "Alabalık Yemi").
+  Panel kalıbı `{urun_baslik}` yapılınca sitede görünür.
+- Varyant (renk/numara) adlarına dokunulmaz.
