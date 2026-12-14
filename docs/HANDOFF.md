@@ -22,7 +22,8 @@
 - Hatırlatma: kurulum oturunca API uygulamasında yalnızca Katalog okuma/yazma + Mağaza okuma bırakılıp yeniden onay alınacak.
 
 ## İlk canlı deneme (2026-12-14)
-- Ürün 207 (Okuma Revenger Tele Surf 390): meta açıklama + yeni açıklama (detail 25305) yayında, canlıda doğrulandı. Yedek: backups/207-*.json (git dışı). Araştırma: research/207.json.
+- Ürün 207 (Okuma Revenger Tele Surf 390): meta açıklama + STİLLİ açıklama (detail 25305, content/207.json + scripts/render_description.py) yayında, canlıda ekran görüntüsüyle doğrulandı. Kullanıcı tasarımı ve renkleri onayladı: "böyle devam edeceğiz".
+- Tema: ürün adı 2 kez H1 basılıyor (tüm ürünlerde, açıklamadan bağımsız); kullanıcı İdeaSoft/tema tarafında bakacak. Yedek: backups/207-*.json (git dışı). Araştırma: research/207.json.
 - Bulgu: tema `<title>` için pageTitle'ı kullanmıyor (`ad|marka`). Çözüm kullanıcıya soruldu (panel SEO başlık ayarı ya da ürün adı).
 
 ## Sıradaki adımlar
