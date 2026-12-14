@@ -1,0 +1,8 @@
+{
+ "match": "Ürün kodu SHMJDTSC = Shimano resmi sayfa kodu",
+ "sources": [
+  "https://fish.shimano.com/en-GB/product/accessories/sunglasses/p-shmjdtsc.html",
+  "https://www.leurredelapeche.fr/gb/16096-polarizing-glasses-shimano-eyewear-ultegra.html"
+ ],
+ "id": 44270
+}
