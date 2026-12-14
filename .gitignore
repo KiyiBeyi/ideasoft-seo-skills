@@ -1,0 +1,6 @@
+.env
+*.secret*
+credentials*.json
+service-account*.json
+state/
+backups/
