@@ -4,6 +4,15 @@ Kullanıcının verdiği örnek sayfanın (bir rakip İdeaSoft mağazası) yaln�
 uzun, bölümlü, teknik tablolu, kullanım odaklı. Metin, başlık adları, sıra ve kutu türleri **bizim**.
 Hiçbir cümle, başlık ya da ifade örnek sayfadan kopyalanmaz.
 
+## Araştırma (yazmadan önce, her ürün)
+- Ürünü adı, stok kodu (sku) ve barkoduyla internette ara: Türk satıcılar, marka sitesi/katalog, Avrupa mağazaları.
+- **Eşleşme şartı:** ürün kodu/barkod tutuyor ya da ad + ölçü + atar/gramaj birebir aynı. Benzer model (ör. Alaris ≠ Revenger) asla kullanılmaz.
+- Alınan: renk seçenekleri, paket içeriği/adet, ağırlık, aksiyon/güç, malzeme, halka/rulman vb. **ölçülebilir veriler**.
+- Kaynaklar arasında çelişki varsa (ör. iki farklı atar değeri) o bilgi yazılmaz.
+- Metin hiçbir kaynaktan kopyalanmaz; yalnızca veri alınır, cümleler bizim.
+- Kullanılan kaynak adresleri `research/<id>.json` içinde saklanır (denetim için).
+- Maliyet: ürün başına ~1 arama + 1-2 sayfa okuma (≈0,005-0,01 USD).
+
 ## Ses ve üslup
 - Hitap **siz**, ama mesafeli değil: tezgâhın arkasındaki deneyimli balıkçı esnafı konuşuyor.
 - Kısa, net cümleler. Bir paragrafta en fazla 3-4 cümle.
