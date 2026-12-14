@@ -9,9 +9,13 @@
 - Redirect URI: https://mutlubalikcilik.net
 - Kullanıcı ortam değişkenlerini girecek: IDEASOFT_CLIENT_ID, IDEASOFT_CLIENT_SECRET, IDEASOFT_SHOP, IDEASOFT_REDIRECT_URI.
 
+## Bağlantı (2026-12-14, tamamlandı)
+- OAuth onayı alındı, anahtar `state/tokens.json`'da (git dışı). Erişim 86400 sn, yenileme anahtarı var; `ideasoft_auth.py token` gerekirse yeniler.
+- Dönüş adresi www'lu geldi (https://www.mutlubalikcilik.net/?state=..&code=..&domain=..&user_id=3); token takası yine de www'suz redirect_uri ile başarılı.
+- `GET /admin-api/products?limit=1` -> 200, liste döner. SEO alanları: `name`, `slug`, `pageTitle`, `metaDescription`, `metaKeywords`, `canonicalUrl`, `targetKeyword`, `detail.details` (HTML açıklama, `detail.id` ayrı kayıt), ayrıca bilgi amaçlı `solvedCount`/`seoTotalRuleCount` (İdeaSoft SEO puanı).
+
 ## Sıradaki adımlar
-1. `python3 scripts/ideasoft_auth.py url` -> kullanıcıya bağlantı; dönüşteki `code=` değerini al, `... code <KOD>`.
-2. Örnek ürün çek (`GET /admin-api/products?limit=1`), SEO alan adlarını doğrula, SKILL.md'yi doldur.
+1. ~~OAuth~~ tamam. ~~Örnek ürün çek~~ tamam; kalan: SKILL.md'ye yukarıdaki alan adlarını işle, PUT ile güncelleme biçimini tek üründe doğrula.
 3. Search Console servis hesabı kurulumu (GSC_CREDENTIALS_PATH).
 4. Site analizi (seo-audit, seo-sitemap, seo-ecommerce) -> öncelik listesi.
 5. 5 ürünle deneme, kullanıcı onayı, sonra zamanlanmış görevlerle sürekli döngü.
