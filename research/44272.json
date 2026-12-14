@@ -1,9 +1,8 @@
 {
- "match": "SPRO Trout Master Wobbla",
+ "id": 44272,
  "sources": [
   "https://www.leurredelapeche.fr/gb/9354-hard-bait-spro-trout-master-wobbla-3cm.html",
   "https://www.adh-fishing.com/spro-trout-master-uv-wobbla-mini-crankbait"
  ],
- "conflict": "boy: AB siteleri 3 cm, mağaza adı 3,7 cm; kullanıcıya soruldu",
- "id": 44272
+ "notes": "Boy 3 cm (2 AB satıcısı); mağaza adındaki 3,7 cm doğrulanamadı -> açıklamada 3 cm. İğne no (#6) doğrulanamadı -> yazılmadı."
 }
