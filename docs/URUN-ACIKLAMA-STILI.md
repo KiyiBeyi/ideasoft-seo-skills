@@ -23,7 +23,7 @@ Hiçbir cümle, başlık ya da ifade örnek sayfadan kopyalanmaz.
 ## Görünüm ve başlık kuralları
 - Açıklama düz HTML değil: `scripts/render_description.py` şablonu ile **inline CSS**'li kutular (İdeaSoft `<style>` taşımaz).
   İçerik `content/<id>.json` olarak yazılır, HTML bu betikle üretilir. Elle HTML yazılmaz.
-- Renkler mağazanın kendi paleti: koyu deniz mavisi #0F3D57, marka yeşili #3FA51F, kum #F7F3EA, koyu #1D1C1F.
+- Renkler Mutlu Balıkçılık logosundan: lacivert #172F5A, sarı #EAAC1F, siyah #1D1C1F (+ açık zemin #F3F5F9, krem #FFF7E1). Kullanıcı onaylı.
 - Örnek sayfadan farklı: siyah-lime gradyan, numaralı yuvarlak kartlar, seri rozeti KULLANILMAZ.
 - **Açıklamada H1 YOK.** Tema ürün adını zaten H1 basıyor. İlk kutu H2 ve ürün adının birebir tekrarı değil, fayda içeren bir başlık.
 - Yayın öncesi masaüstü (1280) + mobil (390) ekran görüntüsüyle kontrol.
