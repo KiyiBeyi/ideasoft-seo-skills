@@ -21,6 +21,10 @@
 - Bu depo PUBLIC: anahtar asla buraya yazılmaz.
 - Hatırlatma: kurulum oturunca API uygulamasında yalnızca Katalog okuma/yazma + Mağaza okuma bırakılıp yeniden onay alınacak.
 
+## İlk canlı deneme (2026-12-14)
+- Ürün 207 (Okuma Revenger Tele Surf 390): meta açıklama + yeni açıklama (detail 25305) yayında, canlıda doğrulandı. Yedek: backups/207-*.json (git dışı). Araştırma: research/207.json.
+- Bulgu: tema `<title>` için pageTitle'ı kullanmıyor (`ad|marka`). Çözüm kullanıcıya soruldu (panel SEO başlık ayarı ya da ürün adı).
+
 ## Sıradaki adımlar
 1. ~~OAuth~~ tamam. ~~Örnek ürün çek~~ tamam; kalan: SKILL.md'ye yukarıdaki alan adlarını işle, PUT ile güncelleme biçimini tek üründe doğrula.
 3. Search Console servis hesabı kurulumu (GSC_CREDENTIALS_PATH).

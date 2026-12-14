@@ -1,0 +1,7 @@
+{"id": 207, "sku": "47953", "match": "Erol Denizcilik ürün kodu 47953 = bizim sku",
+ "sources": ["https://www.eroldenizcilik.com/okuma-revenger-tele-surf-390-cm-100-200-4-parca-surf-kamisi-24431",
+             "https://www.sabahsuyu.com/okuma-revenger-3.90mt-100-250gr-teleskopik-surf-kamisi-23273",
+             "https://www.okumafishing.com/cs/attachment/CarboniteProTeleSurfRod-RevengerTeleSurfRod.pdf.html"],
+ "facts": {"model": "RV-390", "power": "H", "length": "390 cm", "sections": "4 tele", "casting": "100-200 g", "weight": "456 g",
+           "features": ["yüksek katsayılı karbon", "titanyum oksit yuvalı derin kalıplı halkalar", "koruyucu halka kılıfı", "alüminyum vidalı uç kapağı"]},
+ "published": "2026-12-14"}
