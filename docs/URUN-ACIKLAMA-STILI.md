@@ -20,6 +20,14 @@ Hiçbir cümle, başlık ya da ifade örnek sayfadan kopyalanmaz.
 - Abartı yok: "en iyi", "kesin av", "kırılmaz" gibi iddialar YASAK.
 - **Bilinmeyen özellik uydurulmaz.** Veri yoksa o bölüm yazılmaz.
 
+## Görünüm ve başlık kuralları
+- Açıklama düz HTML değil: `scripts/render_description.py` şablonu ile **inline CSS**'li kutular (İdeaSoft `<style>` taşımaz).
+  İçerik `content/<id>.json` olarak yazılır, HTML bu betikle üretilir. Elle HTML yazılmaz.
+- Renkler mağazanın kendi paleti: koyu deniz mavisi #0F3D57, marka yeşili #3FA51F, kum #F7F3EA, koyu #1D1C1F.
+- Örnek sayfadan farklı: siyah-lime gradyan, numaralı yuvarlak kartlar, seri rozeti KULLANILMAZ.
+- **Açıklamada H1 YOK.** Tema ürün adını zaten H1 basıyor. İlk kutu H2 ve ürün adının birebir tekrarı değil, fayda içeren bir başlık.
+- Yayın öncesi masaüstü (1280) + mobil (390) ekran görüntüsüyle kontrol.
+
 ## Bölüm sırası (veri olan bölümler yazılır)
 1. **Giriş paragrafı**: ilk cümle ürün adı + ne işe yaradığı (hedef anahtar kelime burada, kalın).
 2. **Merada** (`<h2>Merada ...</h2>`): 2-3 cümlelik kısa sahne; ürünün gerçekte nasıl kullanıldığı.
