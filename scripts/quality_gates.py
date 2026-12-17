@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from render_description import render
 
 TITLE_MAX, META_MIN, META_MAX, MIN_WORDS = 60, 120, 155, 150
-ALLOWED = {"div", "h2", "h3", "p", "strong", "em", "b", "i", "span", "table", "thead", "tbody",
+ALLOWED = {"div", "h2", "h3", "h4", "h5", "p", "strong", "em", "b", "i", "span", "table", "thead", "tbody",
            "tr", "th", "td", "br", "ul", "ol", "li"}
 # Doğrulanamaz / satış iddiaları (küçük harfe çevrilmiş metinde aranır)
 BANNED = [
@@ -77,6 +77,9 @@ def check(pid, c, product=None, others=None):
         return [f"şablon hatası: {e}"]
     p = _Tags()
     p.feed(h)
+    if "h1" in p.bad:
+        err.append("açıklamada H1 var (tema ürün adını H1 basar; H2–H5 kullanın)")
+        p.bad.discard("h1")
     if p.bad:
         err.append("izinsiz HTML: " + ", ".join(sorted(p.bad)))
     text = html.unescape(" ".join(p.text))

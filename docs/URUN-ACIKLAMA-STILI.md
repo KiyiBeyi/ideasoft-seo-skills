@@ -25,7 +25,7 @@ Hiçbir cümle, başlık ya da ifade örnek sayfadan kopyalanmaz.
   İçerik `content/<id>.json` olarak yazılır, HTML bu betikle üretilir. Elle HTML yazılmaz.
 - Renkler Mutlu Balıkçılık logosundan: lacivert #172F5A, sarı #EAAC1F, siyah #1D1C1F (+ açık zemin #F3F5F9, krem #FFF7E1). Kullanıcı onaylı.
 - Örnek sayfadan farklı: siyah-lime gradyan, numaralı yuvarlak kartlar, seri rozeti KULLANILMAZ.
-- **Açıklamada H1 YOK.** Tema ürün adını zaten H1 basıyor. İlk kutu H2 ve ürün adının birebir tekrarı değil, fayda içeren bir başlık.
+- **Açıklamada H1 YOK** (kalite kapısı reddeder). Tema ürün adını zaten H1 basıyor. Başlıklar H2 → H3 → H4 → H5 sırasıyla kullanılır. İlk kutu H2 ve ürün adının birebir tekrarı değil, fayda içeren bir başlık.
 - Yayın öncesi masaüstü (1280) + mobil (390) ekran görüntüsüyle kontrol.
 
 ## Bölüm sırası (veri olan bölümler yazılır)

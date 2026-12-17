@@ -16,6 +16,7 @@ Varyantlar (API'de `parent` dolu alt ürünler) ASLA işlenmez: açıklama ve SE
 ## 3. Kalite kapıları (düz Python, token harcamaz; biri bile geçmezse yayın YOK)
 - pageTitle ≤ 60, metaDescription 120–155 karakter; boş alan yok.
 - Açıklama: yalnız izinli HTML etiketleri; en az 150 kelime; Türkçe.
+- Açıklamada **H1 etiketi ASLA kullanılmaz**: ürün sayfasında tema ürün adını zaten H1 basar. Açıklamadaki başlıklar hiyerarşiyle H2, H3, H4, H5 olarak yazılır (bölüm başlığı H2, alt başlık H3…).
 - Uydurma bilgi yok: ölçü, malzeme, ağırlık, marka iddiası yalnızca ürünün kendi verisinde/mağaza kaynağında varsa yazılır. Veri yoksa o cümle yazılmaz.
 - Fiyat, indirim, stok, kargo süresi, "en iyi/1 numara" gibi doğrulanamaz iddia yok.
 - Mağaza içinde başka ürünle aynı meta açıklama/başlık yok.
