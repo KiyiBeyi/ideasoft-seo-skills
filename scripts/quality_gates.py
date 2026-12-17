@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from render_description import render
 
 TITLE_MAX, META_MIN, META_MAX, MIN_WORDS = 60, 120, 155, 150
+SIM_MAX = 0.40  # başka bir ürün açıklamasıyla 5 kelimelik dizi örtüşmesi üst sınırı (yakın kopya içerik)
 ALLOWED = {"div", "h2", "h3", "h4", "h5", "p", "strong", "em", "b", "i", "span", "table", "thead", "tbody",
            "tr", "th", "td", "br", "ul", "ol", "li"}
 # Doğrulanamaz / satış iddiaları (küçük harfe çevrilmiş metinde aranır)
@@ -45,6 +46,19 @@ class _Tags(HTMLParser):
 
 def norm(s):
     return re.sub(r"\s+", " ", (s or "").strip().lower())
+
+
+def shingles(text, n=5):
+    w = re.findall(r"[\wçğıöşüâîû]+", (text or "").lower())
+    return {tuple(w[k:k + n]) for k in range(len(w) - n + 1)}
+
+
+def overlap(a, b):
+    return len(a & b) / max(1, min(len(a), len(b)))
+
+
+def plain(c):
+    return html.unescape(re.sub(r"<[^>]+>", " ", render(c)))
 
 
 def all_content(exclude=None):
@@ -118,6 +132,17 @@ def check(pid, c, product=None, others=None):
             err.append(f"meta açıklama {oid} ile aynı")
         if norm(o.get("pageTitle")) == norm(title):
             err.append(f"pageTitle {oid} ile aynı")
+    # Yakın kopya içerik: başka bir ürün açıklamasıyla örtüşme sınırı
+    mine = shingles(text)
+    for oid, o in others.items():
+        if str(oid).startswith("magaza:") or str(oid) == str(pid) or not o.get("features"):
+            continue
+        try:
+            r = overlap(mine, shingles(plain(o)))
+        except Exception:
+            continue
+        if r > SIM_MAX:
+            err.append(f"açıklama {oid} ile %{r*100:.0f} benzer (≤%{SIM_MAX*100:.0f}) → yakın kopya içerik")
     # Ürün adı: yalnız yazım/biçim düzeltmesi
     if product is not None and c.get("name"):
         old, new = norm(product.get("name")), norm(c["name"])
