@@ -1,6 +1,6 @@
 {
  "title": "Islak Havada Net Görüş: Shimano Lesath BM Tortoiseshell",
- "lead": "<strong>Shimano Lesath BM Tortoiseshell Blue & Silver Mirror, BIOBASE G850 çerçeveli, mavi-gümüş aynalı polikarbonat camlara sahip bir güneş gözlüğüdür.</strong> Camlarındaki hidrofobik kaplama suyu iter ve buğulanmayı azaltır; serpinti ve yağmur altında görüşünüzü korur.",
+ "lead": "<strong>Shimano Lesath BM Tortoiseshell Blue & Silver Mirror</strong>, kaplumbağa kabuğu desenli BIOBASE G850 çerçeveli, mavi-gümüş ayna kaplı polikarbonat camlı bir güneş gözlüğüdür. Camdaki hidrofobik kaplama, serpinti ve yağmur damlalarının yüzeyde tutunmasını zorlaştırır.",
  "chips": [
   [
    "Cam",
@@ -20,35 +20,35 @@
   ]
  ],
  "tips": [
-  "Hidrofobik kaplama sayesinde serpintide camı silmek yerine hafifçe sallamanız çoğu zaman yeterlidir.",
-  "Kaplamayı korumak için camları alkollü ya da sert temizleyicilerle silmeyin; tatlı su ve mikrofiber bez yeterlidir.",
-  "Mavi-gümüş aynalı cam parlak günlerde rahat ettirir; loş saatlerde daha açık bir cam tercih edin."
+  "Islandığında camı silmeden önce hafifçe sallayın; hidrofobik yüzeyde damlaların çoğu kendiliğinden akar.",
+  "Kaplamanın ömrü için alkollü mendil ya da cam temizleyici kullanmayın, tatlı su ve mikrofiber bez yeterlidir.",
+  "Gün batımına doğru ışık düştüğünde aynalı camı çıkarıp daha açık bir camla devam etmek gözü rahatlatır."
  ],
  "features": [
   [
-   "Mavi & gümüş ayna cam",
-   "Mavi ve gümüş aynalı yüzey parlak ışığı geri yansıtır."
+   "Mavi & gümüş ayna",
+   "İki tonlu ayna kaplama parlak ışığın bir kısmını geri yansıtır."
   ],
   [
    "Hidrofobik kaplama",
-   "Cam yüzeyi suyu iter ve buğulanmayı azaltır; ıslak havada görüşü korur."
+   "Su damlalarını iter, buğulanmayı azaltır; serpintide görüş netliği korunur."
   ],
   [
-   "Polikarbonat camlar",
-   "Hafif ve darbeye dayanıklı cam malzemesi."
+   "Polikarbonat cam",
+   "Hafif ve darbelere karşı dayanıklı cam malzemesi."
   ],
   [
-   "BIOBASE G850 çerçeve",
-   "Tortoiseshell desenli renkte, hafif çerçeve."
+   "BIOBASE G850, tortoiseshell",
+   "Kaplumbağa kabuğu desenli, hafif çerçeve."
   ]
  ],
- "usage_title": "Nerede Kullanılır?",
- "usage": "Kıyı ve tekne balıkçılığında, spin ve LRF avında, tatlı ve tuzlu suda kullanılabilir.",
+ "usage_title": "Ne Zaman Fark Yaratır?",
+ "usage": "Rüzgârlı havada kayalıklarda, dalga serpintisi alan iskelelerde ve hafif yağmurda; camı sık silmek istemediğiniz anlarda öne çıkar.",
  "targets": [
-  "Kıyı balıkçılığı",
-  "Tekne",
-  "Spin",
-  "LRF"
+  "Kayalık",
+  "Serpinti",
+  "Yağmurlu hava",
+  "İskele"
  ],
  "specs": [
   [
@@ -78,11 +78,15 @@
  ],
  "faq": [
   [
-   "Hidrofobik kaplama ne işe yarar?",
-   "Cam yüzeyindeki su damlalarının tutunmasını azaltır; serpinti ve yağmurda camı silmeden görüşünüzü korur, buğulanmayı da azaltır."
+   "Bu gözlük polarize mi?",
+   "Shimano'nun ürün sayfası bu model için polarize ifadesi kullanmıyor; bu yüzden polarize olarak belirtmiyoruz. Öne çıkan özelliği hidrofobik kaplamalı aynalı camdır."
+  ],
+  [
+   "Matte Black modelinden farkı ne?",
+   "Aynı Lesath BM serisidir; bu model kaplumbağa kabuğu desenli çerçeve ve mavi-gümüş ayna cam ile gelir."
   ]
  ],
- "closing": "Işık koşullarınıza en uygun cam rengini seçmek için <strong>Mutlu Balıkçılık</strong>'a danışın; diğer Shimano modelleriyle karşılaştıralım.",
+ "closing": "Islak hava için mi yoksa güneşli gün için mi gözlük aradığınızı <strong>Mutlu Balıkçılık</strong>'a söyleyin, seçimi birlikte yapalım.",
  "meta": "Shimano Lesath BM Tortoiseshell Blue & Silver Mirror: hidrofobik kaplamalı aynalı polikarbonat cam, BIOBASE G850 çerçeve. Islak havada net görüş.",
  "pageTitle": "Shimano Lesath BM Tortoiseshell Aynalı Güneş Gözlüğü"
 }

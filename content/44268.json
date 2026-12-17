@@ -1,6 +1,6 @@
 {
  "title": "Açık Denizin Güneşine Karşı: Shimano Technium Matte Black & Blue Mirror",
- "lead": "<strong>Shimano Technium Matte Black & Blue Mirror, mat siyah Grilamid TR 90 çerçeve ve mavi aynalı polarize TAC camlara sahip bir balıkçı güneş gözlüğüdür.</strong> Aynalı camı, tekneden ya da açık sahilden yapılan avlarda güçlü güneşe karşı göz konforu sağlar.",
+ "lead": "<strong>Shimano Technium Matte Black & Blue Mirror</strong>, mat siyah Grilamid TR 90 çerçeve üzerine mavi aynalı TAC polarize cam takılmış bir balıkçı gözlüğüdür. Ayna katmanı gelen sert ışığın bir kısmını daha camın yüzeyinde geri gönderir; tekne güvertesinde ve ağaçsız sahillerde gün boyu kısılmayan gözler için tasarlanmıştır.",
  "chips": [
   [
    "Cam",
@@ -20,43 +20,43 @@
   ]
  ],
  "tips": [
-  "Mavi aynalı cam teknede ve açık sahilde, suyun güneşi en sert yansıttığı yerlerde fark yaratır.",
-  "Teknede gözlüğü bir boyun ipiyle kullanın; ani bir dalgada denize düşmesini önler.",
-  "Aynalı yüzeyi kum ve tuzla silmeyin; önce tatlı suyla durulayıp kutudaki yumuşak keseyle kurulayın."
+  "Öğle saatlerinde tekneden suya bakarken mavi ayna gözünüzü korur; sabah ve akşamüstü loş ışıkta daha açık tonlu bir cam düşünün.",
+  "Dalgalı havada gözlüğü bir boyun ipine bağlayın, denize düşen gözlük çoğu zaman geri gelmez.",
+  "Ayna kaplamayı tuzlu elle ovmayın; önce tatlı suyla akıtın, sonra kutudaki keseyle kurulayın."
  ],
  "features": [
   [
-   "Polarize camlar",
-   "Su yüzeyindeki yansımayı ve parlamayı azaltır, suyun içini daha net görmenize yardımcı olur."
+   "Mavi ayna kaplama",
+   "Camın dış yüzündeki ayna katmanı yoğun güneşte göze ulaşan ışığı azaltır."
   ],
   [
-   "Mavi ayna (blue mirror) cam",
-   "Mavi aynalı yüzey güçlü ışığı geri yansıtır; açık deniz ve parlak güneş için uygundur."
+   "TAC polarize cam",
+   "Sudan yansıyan yatay parlamayı süzer; yüzeyin altındaki hareketi seçmek kolaylaşır."
   ],
   [
-   "UV400 koruma",
-   "Gözlerinizi UVA ve UVB ışınlarına karşı korur."
+   "UV400",
+   "Güneşin UVA ve UVB ışınlarına karşı filtre."
   ],
   [
-   "Çizilmeye dayanıklı kaplama",
-   "Camlar çizilmeye karşı işlem görmüştür."
+   "Çizilmeye karşı işlem",
+   "Cam yüzeyi çizilmeye karşı işlem görmüştür."
   ],
   [
-   "Grilamid TR 90 çerçeve",
-   "Mat siyah, hafif, esnek ve darbeye dayanıklı."
+   "Mat siyah TR 90 çerçeve",
+   "Grilamid TR 90; hafif ve esneyebilen bir çerçeve malzemesi."
   ],
   [
-   "Sert koruma kutusu",
-   "Sert koruma kutusu ve yumuşak cam temizleme kesesiyle gelir."
+   "Sert kutu ve kese",
+   "Taşıma için sert kutu, temizlik için yumuşak kese pakette."
   ]
  ],
  "usage_title": "Nerede Kullanılır?",
- "usage": "Kıyı ve tekne balıkçılığında, spin ve LRF avında, tatlı ve tuzlu suda kullanılabilir.",
+ "usage": "Açık denizde tekne avında, ağaçsız sahillerde ve gölgesiz kıyılarda, güneşin dik geldiği saatlerde kullanım için uygundur.",
  "targets": [
-  "Kıyı balıkçılığı",
+  "Açık deniz",
   "Tekne",
-  "Spin",
-  "LRF"
+  "Sahil",
+  "Yoğun güneş"
  ],
  "specs": [
   [
@@ -94,11 +94,15 @@
  ],
  "faq": [
   [
-   "Kutusuyla mı geliyor?",
-   "Evet, sert koruma kutusu ve yumuşak cam temizleme kesesiyle birlikte gelir."
+   "Aynalı cam ile düz cam arasında fark ne?",
+   "Aynalı cam ışığın bir kısmını yüzeyde geri yansıtır; çok parlak ortamlarda gözü daha az yorar. Düz koyu cam ise renkleri daha az değiştirir."
+  ],
+  [
+   "Paketten neler çıkıyor?",
+   "Gözlük, sert koruma kutusu ve yumuşak temizleme kesesi."
   ]
  ],
- "closing": "Işık koşullarınıza en uygun cam rengini seçmek için <strong>Mutlu Balıkçılık</strong>'a danışın; diğer Shimano modelleriyle karşılaştıralım.",
+ "closing": "Gün içinde hangi saatlerde avlandığınızı <strong>Mutlu Balıkçılık</strong>'a söyleyin; mavi ayna mı yoksa başka bir cam mı uygun, birlikte bakalım.",
  "meta": "Shimano Technium Matte Black & Blue Mirror: mavi aynalı polarize TAC cam, UV400, mat siyah TR 90 çerçeve ve sert kutu. Parlak güneş için.",
  "name": "Shimano Technium Matte Black & Blue Mirror Polarize Güneş Gözlüğü",
  "pageTitle": "Shimano Technium Blue Mirror Polarize Balıkçı Gözlüğü"

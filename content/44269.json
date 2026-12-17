@@ -1,6 +1,6 @@
 {
  "title": "Parlak Günler İçin: Shimano Ultegra Transparent Grey & Dark Grey",
- "lead": "<strong>Shimano Ultegra Transparent Grey & Dark Grey, şeffaf gri Grilamid TR 90 çerçeveli ve koyu gri polarize TAC camlı bir balıkçı güneş gözlüğüdür.</strong> Su yüzeyindeki parlamayı azaltır ve güneşli günlerde gözünüzü yormadan suyun içini görmenize yardımcı olur.",
+ "lead": "<strong>Shimano Ultegra Transparent Grey & Dark Grey</strong>, şeffaf gri Grilamid TR 90 çerçeveli ve koyu gri TAC polarize camlı bir balıkçı gözlüğüdür. Gri cam renkleri kaydırmadan ışığı eşit oranda kıstığı için suyun ve yemin rengini olduğu gibi görmek isteyenlere hitap eder.",
  "chips": [
   [
    "Cam",
@@ -20,41 +20,42 @@
   ]
  ],
  "tips": [
-  "Koyu gri cam güneşin tepede olduğu öğle saatlerinde en rahat camdır; renkleri bozmadan parlamayı keser.",
-  "Kıyıdan bakarken başınızı hafifçe yana eğerek su yüzeyini tarayın; polarizasyonun en çok işe yaradığı açıyı kendiniz bulursunuz.",
-  "Gözlüğü kullanmadığınızda camları aşağı gelecek şekilde bırakmayın; kutusunda saklamak çizilmeyi önler."
+  "Güneş tepedeyken kıyıda yürüyüp suyu tararken koyu gri cam renkleri bozmadan parlamayı alır.",
+  "Su yüzeyini tararken başınızı hafifçe sağa sola eğin; polarizasyonun en etkili olduğu açıyı böyle bulursunuz.",
+  "Gözlüğü camları yere gelecek şekilde bırakmayın; kullanmadığınızda kutusuna koyun."
  ],
  "features": [
   [
-   "Polarize camlar",
-   "Su yüzeyindeki yansımayı ve parlamayı azaltır, suyun içini daha net görmenize yardımcı olur."
+   "Koyu gri cam",
+   "Nötr ton; ışığı azaltırken renk algısını değiştirmez, parlak ve güneşli günler içindir."
   ],
   [
-   "Koyu gri (dark grey) cam",
-   "Koyu gri ton renkleri doğal gösterir; güneşli ve parlak günler için uygundur."
+   "TAC polarize",
+   "Yüzeyden gelen yansıma süzülür, suyun içi daha seçilir olur."
   ],
   [
-   "UV400 koruma",
-   "Gözlerinizi UVA ve UVB ışınlarına karşı korur."
+   "UV400 filtre",
+   "Morötesi ışınlara karşı koruma."
   ],
   [
-   "Çizilmeye dayanıklı camlar",
-   "Günlük merada kullanıma uygun dayanım."
+   "Çizilmeye dayanıklı cam",
+   "Merada sık takılıp çıkarılan bir gözlük için dayanım."
   ],
   [
-   "Grilamid TR 90 çerçeve",
-   "Hafif ve darbeye dayanıklı çerçeve malzemesi."
+   "Şeffaf gri TR 90 çerçeve",
+   "Hafif, darbeye dayanıklı Grilamid malzeme."
   ],
   [
    "Kauçuk sap uçları",
-   "Saplardaki kauçuk iç yüzeyler konfor ve kaymaz tutuş sağlar."
+   "Kulak arkasında kaymayı azaltan kauçuk iç yüzeyler."
   ]
  ],
- "usage_title": "Nerede Kullanılır?",
- "usage": "Kıyı ve tekne balıkçılığında, spin ve LRF avında, tatlı ve tuzlu suda kullanılabilir.",
+ "usage_title": "Hangi Koşulda?",
+ "usage": "Güneşli ve parlak günlerde kıyıdan spin ve LRF avında, gölde ve derede, rengi doğru görmenin önemli olduğu her durumda kullanılabilir.",
  "targets": [
-  "Kıyı balıkçılığı",
-  "Tekne",
+  "Güneşli gün",
+  "Kıyı",
+  "Göl",
   "Spin",
   "LRF"
  ],
@@ -90,11 +91,15 @@
  ],
  "faq": [
   [
-   "Bulutlu havada kullanılır mı?",
-   "Kullanılır, ancak koyu gri cam en çok parlak günlerde fark yaratır. Bulutlu günler için aynı serinin bakır camlı modeline bakabilirsiniz."
+   "Bulutlu havada da kullanılır mı?",
+   "Kullanılır ama koyu gri cam asıl farkını parlak günlerde gösterir. Kapalı havalar için aynı serinin bakır camlı modeli daha uygundur."
+  ],
+  [
+   "Gri cam mı bakır cam mı?",
+   "Gri cam renkleri doğal gösterir ve parlak güneş içindir; bakır cam kontrastı artırır, değişken ve loş ışıkta öne çıkar."
   ]
  ],
- "closing": "Işık koşullarınıza en uygun cam rengini seçmek için <strong>Mutlu Balıkçılık</strong>'a danışın; diğer Shimano modelleriyle karşılaştıralım.",
+ "closing": "Cam rengi seçiminde kararsız kalırsanız <strong>Mutlu Balıkçılık</strong>'a ışık koşullarınızı anlatın, Shimano modelleri arasında birlikte karşılaştıralım.",
  "meta": "Shimano Ultegra Transparent Grey & Dark Grey: koyu gri polarize TAC cam, UV400, hafif Grilamid TR 90 çerçeve. Güneşli günlerde balıkçılık için.",
  "name": "Shimano Ultegra Transparent Grey & Dark Grey Polarize Güneş Gözlüğü",
  "pageTitle": "Shimano Ultegra Dark Grey Polarize Balıkçı Gözlüğü"
