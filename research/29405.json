@@ -5,5 +5,18 @@
   "mağaza açıklaması ve varyant verisi"
  ],
  "notes": "Web'de 9034 modeline ait kaynak bulunamadı; iğne formu bilinmediği için av türü/kullanım yazılmadı. Yalnız 100 adet kutu, black nickel kaplama ve numara seçenekleri.",
- "id": 29405
+ "id": 29405,
+ "keyword_research": {
+  "seeds": [
+   "remixon 9034 black",
+   "remixon 9034",
+   "remixon 9034 black nickel",
+   "remixon 9034 black nickel i̇ğne"
+  ],
+  "suggest": [
+   "remixon 9034 black nickel iğne",
+   "remixon 9034"
+  ],
+  "gsc": []
+ }
 }

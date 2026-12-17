@@ -3,5 +3,15 @@
  "sources": [
   "mağaza açıklaması"
  ],
- "id": 44271
+ "id": 44271,
+ "keyword_research": {
+  "seeds": [
+   "fubelo thermal pro-mask",
+   "fubelo thermal",
+   "fubelo thermal pro-mask termal",
+   "fubelo thermal pro-mask termal kış maskesi"
+  ],
+  "suggest": [],
+  "gsc": []
+ }
 }

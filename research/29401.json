@@ -5,5 +5,48 @@
   "mağaza açıklaması"
  ],
  "notes": "SEP180LOSAF kodlu 1,80 m model web'de bulunamadı; yalnız mağaza verisi (boy, atar, ağırlık, kapalı boy, 2 parça).",
- "id": 29401
+ "id": 29401,
+ "keyword_research": {
+  "seeds": [
+   "daiwa s. palangrotte",
+   "daiwa s.",
+   "daiwa s. palangrotte 1.80m",
+   "daiwa s. palangrotte 1.80m 20-100gr 2p bot kamış",
+   "kamış",
+   "daiwa kamış"
+  ],
+  "suggest": [
+   "daiwa sweepfire",
+   "daiwa silver creek",
+   "daiwa samurai",
+   "daiwa saltiga 4000",
+   "daiwa saltiga 6000",
+   "daiwa saltist 4000",
+   "daiwa strikeforce",
+   "daiwa saltiga 5000",
+   "daiwa saltiga 14000",
+   "daiwa sensor",
+   "kamış",
+   "kamışlı",
+   "kamış olta",
+   "kamış ne demek",
+   "kamış tutucu",
+   "kamışlı köyü",
+   "kamış kalem",
+   "kamışlı nerede",
+   "kamış fiyatları",
+   "kamış çantası",
+   "daiwa kamış",
+   "daiwa kamış yedek parça",
+   "daiwa kamış spin",
+   "daiwa kamış fiyatları",
+   "daiwa kamış modelleri",
+   "daiwa kamış lrf",
+   "daiwa kamış çantası",
+   "daiwa kamış surf",
+   "daiwa kamış 4.20",
+   "daiwa kamış kılıfı"
+  ],
+  "gsc": []
+ }
 }

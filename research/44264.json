@@ -4,5 +4,47 @@
   "https://fish.shimano.com/en-GB/product/accessories/sunglasses/p-shmgftgc.html"
  ],
  "notes": "Polarize/UV kaynakta net değil; yazılmadı",
- "id": 44264
+ "id": 44264,
+ "keyword_research": {
+  "seeds": [
+   "shimano antares transparent",
+   "shimano antares",
+   "shimano antares transparent grey",
+   "shimano antares transparent grey & copper güneş gözlüğü",
+   "gözlüğü",
+   "shimano gözlüğü"
+  ],
+  "suggest": [
+   "shimano antares transparent grey & copper",
+   "окуляри shimano antares transparent grey copper",
+   "shimano antares dc",
+   "shimano antares",
+   "shimano antares dc 2023",
+   "shimano antares dc 2023 mdhg",
+   "shimano antares dc md",
+   "shimano antares dc md hg",
+   "shimano antares 2025",
+   "shimano antares dc md xg",
+   "shimano antares dc 2025",
+   "shimano antares dc md xg 2023",
+   "gözlüğün ingilizcesi",
+   "gözlüğün anlamı",
+   "gözlüğün sözlük anlamı",
+   "gözlüğü",
+   "gözlüğün eş anlamlısı",
+   "gözlüğün icadı",
+   "gözlüğün parçaları",
+   "gözlüğü devlet karşılıyor mu",
+   "gözlüğü kim buldu",
+   "gözlüğün tarihçesi",
+   "shimano balıkçı gözlüğü",
+   "shimano güneş gözlüğü",
+   "shimano bisiklet gözlüğü",
+   "shimano deniz gözlüğü",
+   "shimano balık gözlüğü",
+   "shimano polarize balıkçı gözlüğü",
+   "shimano polarize güneş gözlüğü"
+  ],
+  "gsc": []
+ }
 }

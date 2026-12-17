@@ -4,5 +4,33 @@
   "https://www.leurredelapeche.fr/gb/9354-hard-bait-spro-trout-master-wobbla-3cm.html",
   "https://www.adh-fishing.com/spro-trout-master-uv-wobbla-mini-crankbait"
  ],
- "notes": "Boy 3 cm (2 AB satıcısı); mağaza adındaki 3,7 cm doğrulanamadı -> açıklamada 3 cm. İğne no (#6) doğrulanamadı -> yazılmadı."
+ "notes": "Boy 3 cm (2 AB satıcısı); mağaza adındaki 3,7 cm doğrulanamadı -> açıklamada 3 cm. İğne no (#6) doğrulanamadı -> yazılmadı.",
+ "keyword_research": {
+  "seeds": [
+   "spro tm wobbla",
+   "spro tm",
+   "spro tm wobbla 3",
+   "spro tm wobbla 3 cm 2,15 gr maket yem",
+   "yem",
+   "spro yem"
+  ],
+  "suggest": [
+   "tmax s pro",
+   "spro tm trout master",
+   "yemek sepeti",
+   "yemekteyiz",
+   "yemek tarifleri",
+   "yemek",
+   "yemek sepeti müşteri hizmetleri",
+   "yemek sepeti partner",
+   "yemek duası",
+   "yemek listesi",
+   "yemen",
+   "yemek takımı",
+   "spro yem",
+   "spro silikon yem",
+   "spro maket yem"
+  ],
+  "gsc": []
+ }
 }

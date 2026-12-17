@@ -4,5 +4,30 @@
   "mağazadaki mevcut açıklama (kullanıcı verisi)"
  ],
  "notes": "Oslo yerel marka; veriler mağaza açıklamasından",
- "id": 44284
+ "id": 44284,
+ "keyword_research": {
+  "seeds": [
+   "oslo 10'lu döner",
+   "oslo 10'lu",
+   "oslo 10'lu döner kaşık",
+   "oslo 10'lu döner kaşık alabalık seti",
+   "kaşık",
+   "oslo kaşık"
+  ],
+  "suggest": [
+   "kaşık tatlısı",
+   "kaşıkçı elması",
+   "kaşık tatlısı tarifi",
+   "kaşık dökmesi",
+   "kaşık biberon",
+   "kaşık salata",
+   "kaşıklık",
+   "kasık",
+   "kaşık dökmesi tarifi",
+   "kaşık tatlısı kedi dilli",
+   "oslo kaşık",
+   "oslo kaşık balık"
+  ],
+  "gsc": []
+ }
 }

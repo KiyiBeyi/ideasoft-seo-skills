@@ -3,5 +3,37 @@
  "sources": [
   "mağaza açıklaması"
  ],
- "id": 44282
+ "id": 44282,
+ "keyword_research": {
+  "seeds": [
+   "oslo 5'li döner",
+   "oslo 5'li",
+   "oslo 5'li döner kaşık",
+   "oslo 5'li döner kaşık alabalık seti no:0",
+   "kaşık",
+   "oslo kaşık"
+  ],
+  "suggest": [
+   "oslo 5 light chandelier",
+   "oslo metro line 5",
+   "oslo line 5",
+   "oslo linje 5",
+   "oslo subway line 5",
+   "t bane oslo linje 5",
+   "oslo t bane line 5",
+   "kaşık tatlısı",
+   "kaşıkçı elması",
+   "kaşık tatlısı tarifi",
+   "kaşık dökmesi",
+   "kaşık biberon",
+   "kaşık salata",
+   "kaşıklık",
+   "kasık",
+   "kaşık dökmesi tarifi",
+   "kaşık tatlısı kedi dilli",
+   "oslo kaşık",
+   "oslo kaşık balık"
+  ],
+  "gsc": []
+ }
 }

@@ -49,6 +49,8 @@ def publish(pid, dry_run=False):
     body["pageTitle"] = c["pageTitle"]
     if c.get("keywords"):
         body["metaKeywords"] = c["keywords"]
+    if c.get("targetKeyword"):
+        body["targetKeyword"] = c["targetKeyword"]
     if c.get("name"):
         body["name"] = body["fullName"] = c["name"]
     body["slug"] = p["slug"]  # adres (URL) asla değişmez

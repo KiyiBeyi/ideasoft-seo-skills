@@ -1,7 +1,76 @@
-{"id": 207, "sku": "47953", "match": "Erol Denizcilik ürün kodu 47953 = bizim sku",
- "sources": ["https://www.eroldenizcilik.com/okuma-revenger-tele-surf-390-cm-100-200-4-parca-surf-kamisi-24431",
-             "https://www.sabahsuyu.com/okuma-revenger-3.90mt-100-250gr-teleskopik-surf-kamisi-23273",
-             "https://www.okumafishing.com/cs/attachment/CarboniteProTeleSurfRod-RevengerTeleSurfRod.pdf.html"],
- "facts": {"model": "RV-390", "power": "H", "length": "390 cm", "sections": "4 tele", "casting": "100-200 g", "weight": "456 g",
-           "features": ["yüksek katsayılı karbon", "titanyum oksit yuvalı derin kalıplı halkalar", "koruyucu halka kılıfı", "alüminyum vidalı uç kapağı"]},
- "published": "2026-12-14"}
+{
+ "id": 207,
+ "sku": "47953",
+ "match": "Erol Denizcilik ürün kodu 47953 = bizim sku",
+ "sources": [
+  "https://www.eroldenizcilik.com/okuma-revenger-tele-surf-390-cm-100-200-4-parca-surf-kamisi-24431",
+  "https://www.sabahsuyu.com/okuma-revenger-3.90mt-100-250gr-teleskopik-surf-kamisi-23273",
+  "https://www.okumafishing.com/cs/attachment/CarboniteProTeleSurfRod-RevengerTeleSurfRod.pdf.html"
+ ],
+ "facts": {
+  "model": "RV-390",
+  "power": "H",
+  "length": "390 cm",
+  "sections": "4 tele",
+  "casting": "100-200 g",
+  "weight": "456 g",
+  "features": [
+   "yüksek katsayılı karbon",
+   "titanyum oksit yuvalı derin kalıplı halkalar",
+   "koruyucu halka kılıfı",
+   "alüminyum vidalı uç kapağı"
+  ]
+ },
+ "published": "2026-12-14",
+ "keyword_research": {
+  "seeds": [
+   "okuma revenger tele",
+   "okuma revenger",
+   "okuma revenger tele surf",
+   "okuma revenger tele surf 390 cm 100-200 gr teleskopik surf kamışı",
+   "kamışı",
+   "okuma kamışı"
+  ],
+  "suggest": [
+   "okuma revenger tele surf 420",
+   "okuma revenger tele surf 4.20m",
+   "okuma revenger teleskopik surf kamış 420cm 100 250gr atar",
+   "okuma revenger tele surf 4.20 m 250gr surf olta kamışı",
+   "okuma revenger tele surf 420cm",
+   "okuma revenger tele surf 420cm 150 250gr kamış",
+   "okuma revenger tele",
+   "okuma revenger tele spin",
+   "okuma revenger telescopic",
+   "okuma revenger telescopica",
+   "okuma revenger",
+   "okuma revenger 65",
+   "okuma revenger 55",
+   "okuma revenger 40",
+   "okuma revenger 420",
+   "okuma revenger rv-40",
+   "okuma revenger 6000",
+   "okuma revenger 8000",
+   "okuma revenger 25",
+   "okuma revenger 4000",
+   "kamışı",
+   "kamışı turki",
+   "kamışı yağlamak",
+   "kamışı ne kurutur",
+   "kamışın hikayesi",
+   "kamışın anlamı",
+   "kamışın ucunda yanma neden olur",
+   "kamışım kurumuş da",
+   "okuma kamışı",
+   "okuma olta kamışı",
+   "okuma tekne kamışı",
+   "okuma sazan kamışı",
+   "okuma göl kamışı",
+   "okuma jig kamışı",
+   "okuma göl kamışı 7 metre",
+   "okuma spin kamışı",
+   "okuma tekne kamışı 180",
+   "okuma bot kamışı"
+  ],
+  "gsc": []
+ }
+}
