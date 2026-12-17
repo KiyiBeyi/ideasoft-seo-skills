@@ -39,3 +39,10 @@
 
 ## Model politikası
 Analiz: Opus. Toplu ürün metni: Sonnet alt ajanları. Doğrulama: düz Python.
+
+## Otomasyon kurulumu (2026-12-17, yeni hesap)
+- Claude ortamı **Mutlu Balıkçılık SEO** kuruldu: izinli adresler (mağaza API, site, Google API'leri), `IDEASOFT_SHOP`, `IDEASOFT_REDIRECT_URI`, kurulum betiği (`install.sh`, 72 skill). `IDEASOFT_CLIENT_ID` / `IDEASOFT_CLIENT_SECRET` kullanıcı tarafından ortam ayarlarına girilecek.
+- Yeni betikler: `common.py`, `quality_gates.py`, `run_batch.py`, `rollback.py`, `build_queue.py`; `publish_product.py` kapılar + durum deposuna yedek + canlı kontrol + otomatik geri alma ile yeniden yazıldı. Sahte mağazayla uçtan uca test edildi (başarı, kapıya takılma, API hatası, geri alma hatası → STOP, 3 hata sigortası, kuru deneme).
+- Çalışma talimatı: `docs/OTOMASYON-CALISMA.md`. Durum deposunda `progress.json` (207, 44272, 44277 işlenmiş) ve `limits.json` (günlük tavan 20).
+- 44270 ve 44282 içeriklerinde kapıya takılan iki ifade yeniden yazıldı ("en iyi", "fiyat").
+- Sıradaki: giriş bilgileriyle canlı bağlantı testi, `build_queue.py`, 20 ürünlük ilk deneme. Zamanlanmış görev 20'lik denemeden sonra kurulacak.
