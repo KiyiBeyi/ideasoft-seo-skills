@@ -1,0 +1,9 @@
+{
+ "match": "web yok",
+ "store_only": true,
+ "sources": [
+  "mağaza açıklaması ve varyant verisi"
+ ],
+ "notes": "Web'de 9034 modeline ait kaynak bulunamadı; iğne formu bilinmediği için av türü/kullanım yazılmadı. Yalnız 100 adet kutu, black nickel kaplama ve numara seçenekleri.",
+ "id": 29405
+}

@@ -1,0 +1,9 @@
+{
+ "match": "web yok",
+ "store_only": true,
+ "sources": [
+  "mağaza açıklaması"
+ ],
+ "notes": "SEP180HOSAF kodlu 1,80 m model web'de bulunamadı; yalnız mağaza verisi (boy, atar, ağırlık, kapalı boy, 2 parça).",
+ "id": 29400
+}

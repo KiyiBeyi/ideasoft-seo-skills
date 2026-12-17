@@ -1,0 +1,9 @@
+{
+ "match": "web yok",
+ "store_only": true,
+ "sources": [
+  "mağaza açıklaması"
+ ],
+ "notes": "Remixon Sapphire için web'de eşleşen kaynak bulunamadı; yalnız mağaza verisi (boy, atar, ağırlık, kapalı boy, parça, halka).",
+ "id": 29404
+}
