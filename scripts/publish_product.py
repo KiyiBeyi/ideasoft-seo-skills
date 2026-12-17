@@ -34,6 +34,8 @@ def publish(pid, dry_run=False):
     c = json.loads((ROOT / f"content/{pid}.json").read_text(encoding="utf-8"))
     p = api("GET", f"products/{pid}")
     errs = check(pid, c, product=p)
+    if p.get("parent"):  # varyant: SEO/açıklama ana üründen yansır, asla yazılmaz
+        errs = ["varyant ürün (parent dolu): yalnız ana ürün işlenir"] + errs
     if errs:
         add_review(pid, p.get("name"), errs)
         return "review", "; ".join(errs)
