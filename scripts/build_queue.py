@@ -4,7 +4,7 @@
 Yazar (durum deposu): queue.json  -> sıralı [{id,name,sku,slug,reason}]
                       magaza_seo.json -> {id: {meta, title}}  (tekillik kontrolü için)
 Sıra: 1) boş pageTitle/metaDescription  2) en yeni (id büyükten küçüğe)
-Yalnız yayında (status=1) ürünler; işlenmiş/incelemedeki ürünler atlanır.
+Yalnız yayında (status=1) ana ürünler; varyantlar (parent dolu) ve işlenmiş/incelemedeki ürünler atlanır.
 Kullanım: build_queue.py [--max-pages N]
 """
 import argparse, sys
@@ -31,7 +31,7 @@ def fetch_all(max_pages):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max-pages", type=int, default=200)
+    ap.add_argument("--max-pages", type=int, default=2000)
     a = ap.parse_args()
     state_pull()
     prods = fetch_all(a.max_pages)
@@ -41,6 +41,8 @@ def main():
     for p in prods:
         pid = str(p["id"])
         seo[pid] = {"meta": p.get("metaDescription") or "", "title": p.get("pageTitle") or ""}
+        if p.get("parent"):  # varyant (alt ürün): SEO ana üründe yapılır
+            continue
         if pid in seen or p.get("status") not in (1, True, "1"):
             continue
         empty = not (p.get("pageTitle") or "").strip() or not (p.get("metaDescription") or "").strip()
