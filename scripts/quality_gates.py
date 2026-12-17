@@ -22,6 +22,7 @@ BANNED = [
     (r"\bgaranti", "garanti iddiası"), (r"\bindirim", "indirim"), (r"\bkampanya", "kampanya"),
     (r"\bfiyat", "fiyat"), (r"₺|\btl\b", "para birimi"), (r"\bucuz", "ucuz"),
     (r"\bstokta\b|\bstok durumu|\bsınırlı stok|\btükenmeden", "stok"),
+    (r"\badas\b", "başka mağazanın adı (Adas)"),
     (r"\bkargo", "kargo"), (r"\baynı gün", "teslim süresi"), (r"\brakipsiz\b|\bpiyasanın en", "rakip iddiası"),
 ]
 TR_WORDS = {"ve", "bir", "için", "ile", "bu", "da", "de", "olarak", "daha", "çok", "en", "gibi"}
