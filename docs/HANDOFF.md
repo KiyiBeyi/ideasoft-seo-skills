@@ -46,3 +46,23 @@ Analiz: Opus. Toplu ürün metni: Sonnet alt ajanları. Doğrulama: düz Python.
 - Çalışma talimatı: `docs/OTOMASYON-CALISMA.md`. Durum deposunda `progress.json` (207, 44272, 44277 işlenmiş) ve `limits.json` (günlük tavan 20).
 - 44270 ve 44282 içeriklerinde kapıya takılan iki ifade yeniden yazıldı ("en iyi", "fiyat").
 - Sıradaki: giriş bilgileriyle canlı bağlantı testi, `build_queue.py`, 20 ürünlük ilk deneme. Zamanlanmış görev 20'lik denemeden sonra kurulacak.
+
+## Durum (2026-12-18 gece, oturum ara verdi)
+- **Yayında:** 23 ürün (progress.json). 20'lik deneme + eski 3 (207, 44272, 44277) kapılara uyumlu yeniden yayınlandı.
+- **Kurallar eklendi:** varyantlar işlenmez (kuyruk + yayın engeli); açıklamada H1 yok, başlıklar H2–H5; açıklama benzerliği başka ürünle %40'ı geçemez (quality_gates.py).
+- **Yayın bekleyen (kullanıcı onayı gerekli):** 29400, 29403, 44267, 44268, 44269 yakın kopya nedeniyle yeniden yazıldı (benzerlik %42–72 → %6–13), içerik dalda; canlıda hâlâ eski metin.
+  Komut: `python3 scripts/publish_product.py 29400 29403 44267 44268 44269`
+- **Açık eksikler (zamanlanmış görevden ÖNCE kapatılacak):**
+  1. `targetKeyword` ve `metaKeywords` 23 üründe gerçek sorgulara göre doldurulacak (yayın betiği targetKeyword yazıyor; içerik alanı `targetKeyword`).
+  2. Görsel alt metni hiç yazılmıyor: API uç noktası tek üründe denenip doğrulanacak.
+  3. Kalite kapısına: anahtar kelime zorunlu (4–6, ≥2 uzun kuyruk), targetKeyword başlık/meta/ilk paragrafta.
+  4. Tema: ürün adı 2 kez H1; `<title>` pageTitle'ı kullanmıyor (panelde `{urun_baslik}` ayarı) → kullanıcıda.
+  5. Kuyruk stokta olmayan ürünleri de içeriyor (ör. 29402); stoktakiler öne alınabilir.
+- **Anahtar kelime verisi:** `scripts/keywords.py` Google önerilerini research/<id>.json → keyword_research'e yazdı (23 ürün). Ham, gürültülü: ürünle eşleşmeyenler elle elenecek.
+  Ortama suggestqueries.google.com ve www.google.com izni eklendi.
+- **Search Console:** `scripts/gsc.py` hazır (hizmet hesabı + OAuth). Hizmet hesabı anahtarı durum deposunda
+  (`gsc-service-account.json`), giriş çalışıyor ama **mülk erişimi YOK**: `mutlu-gsc@mutlu-seo.iam.gserviceaccount.com`
+  Search Console'a "Kısıtlı" kullanıcı olarak eklenemedi ("E-posta bulunamadı"). Seçenekler: tekrar eklemeyi denemek
+  ya da Masaüstü OAuth istemcisi (`gsc-oauth-client.json`) → `gsc.py auth-url` / `auth-code`.
+  Not: anahtar içeriği sohbete düştü; kurulum bitince Google Cloud'da anahtarı yenile.
+- Zamanlanmış görev KURULMADI (kullanıcı önce yukarıdakilerin düzeltilmesini istiyor).
