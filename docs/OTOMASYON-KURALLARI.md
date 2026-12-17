@@ -10,6 +10,7 @@ Bu dosya her zamanlanmış çalışmanın İLK okuduğu dosyadır. Kurallar onay
 ## 2. Neye dokunulur, neye dokunulmaz
 Otomatik yazılabilir: ürün açıklaması (detail.details), pageTitle, metaDescription, metaKeywords, targetKeyword, canonicalUrl (yalnız kendi URL'si), görsel alt metni.
 ASLA otomatik değiştirilmez: slug/URL, fiyat, stok, varyant, kategori ağacı, sipariş/üye/ödeme verisi, ürünün yayında/pasif durumu.
+Varyantlar (API'de `parent` dolu alt ürünler) ASLA işlenmez: açıklama ve SEO ayarları ana üründen varyantlara yansır. Yalnız ana ürünler (`parent` boş) kuyruğa girer ve yazılır.
 Ürün adı: yalnız yazım/biçim düzeltmesi (anlamı değiştirmeden); şüphede dokunma, `inceleme.md`'ye yaz.
 
 ## 3. Kalite kapıları (düz Python, token harcamaz; biri bile geçmezse yayın YOK)
